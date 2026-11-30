@@ -265,6 +265,8 @@ def build_physics(j, grp):
     j.param().set("omega_rpm", f"{OMEGA_RPM}")
     j.param().set("pin", f"{PIN}[Pa]")
     j.param().set("pout", f"{POUT}[Pa]")
+    j.param().set("Ri", f"{Ri}[mm]")
+    j.param().set("Ro", f"{Ro}[mm]")
     j.param().set("omega", "omega_rpm*2*pi/60")
     JArr = jpype.JArray(jpype.JInt)
 
