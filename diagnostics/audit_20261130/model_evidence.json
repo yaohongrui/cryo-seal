@@ -1,0 +1,2549 @@
+{
+  "source": "D:\\comsol\\干气密封\\复现_张国渊2023\\zhang2023_L1_sector_x100_ready.mph",
+  "sha256_before": "d573bb36aa9013d641795fe9c50e558b272704822cb288ed5531fa24700dddd0",
+  "archive_settings": [
+    {
+      "class": "PhysicsFeature",
+      "tag": "fp1",
+      "op": "FluidProperties",
+      "values": {
+        "MixingLengthLimit": "1|1,'Automatic'",
+        "l_mix_lim": "1|1,'1'",
+        "LengthScaleSpecification": "1|1,'Automatic'",
+        "lref": "1|1,'1'",
+        "rho_mat": "1|1,'userdef'",
+        "rho": "1|1,'807.01[kg/m^3]'",
+        "minput_temperature_src": "1|1,'fromCommonDef'",
+        "minput_temperature": "1|1,'293.15[K]'",
+        "editModelInputs": "1|1,'0'",
+        "Constitutiverelation": "1|1,'Newtonian'",
+        "mu_mat": "1|1,'userdef'",
+        "mu": "1|1,'0.00016197[Pa*s]'",
+        "nonNewtonianModels": "1|1,'PowerLaw'",
+        "sr_ref": "1|1,'1[1/s]'",
+        "sr_lowlimit": "1|1,'0.01[1/s]'",
+        "m_p": "1|1,'10[s]'",
+        "mu_init_app": "1|1,'spf.mu0e'",
+        "kf": "1|1,'1[1/s]'",
+        "kb": "1|1,'1[1/s]'",
+        "m_y0": "1|1,'1e-3[Pa*s]'",
+        "m_yt": "1|1,'0[Pa*s]'",
+        "tau_y0": "1|1,'0[N/m^2]'",
+        "tau_yt": "1|1,'0[N/m^2]'",
+        "nb": "1|1,'1'",
+        "nf": "1|1,'1'",
+        "m_pow_mat": "1|1,'from_mat'",
+        "m_pow": "1|1,'1e-3[Pa*s]'",
+        "n_pow_mat": "1|1,'from_mat'",
+        "n_pow": "1|1,'1'",
+        "mu0_mat": "1|1,'from_mat'",
+        "mu0": "1|1,'1e-3[Pa*s]'",
+        "mu_inf_mat": "1|1,'from_mat'",
+        "mu_inf": "1|1,'0[Pa*s]'",
+        "lam_car_mat": "1|1,'from_mat'",
+        "lam_car": "1|1,'0[s]'",
+        "n_car_mat": "1|1,'from_mat'",
+        "n_car": "1|1,'1'",
+        "mu0cy_mat": "1|1,'from_mat'",
+        "mu0cy": "1|1,'1e-3[Pa*s]'",
+        "mu_infcy_mat": "1|1,'from_mat'",
+        "mu_infcy": "1|1,'0[Pa*s]'",
+        "lam_cy_mat": "1|1,'from_mat'",
+        "lam_cy": "1|1,'0[s]'",
+        "n_cy_mat": "1|1,'from_mat'",
+        "n_cy": "1|1,'1'",
+        "a_car_mat": "1|1,'from_mat'",
+        "a_car": "1|1,'2'",
+        "mu0cw_mat": "1|1,'from_mat'",
+        "mu0cw": "1|1,'1e-3[Pa*s]'",
+        "lam_cw_mat": "1|1,'from_mat'",
+        "lam_cw": "1|1,'0[s]'",
+        "n_cw_mat": "1|1,'from_mat'",
+        "n_cw": "1|1,'1'",
+        "mu_p_mat": "1|1,'from_mat'",
+        "mu_p": "1|1,'1e-3[Pa*s]'",
+        "tau_y_mat": "1|1,'from_mat'",
+        "tau_y": "1|1,'0[N/m^2]'",
+        "mu_infs_mat": "1|1,'from_mat'",
+        "mu_infs": "1|1,'0[Pa*s]'",
+        "m_pows_mat": "1|1,'from_mat'",
+        "m_pows": "1|1,'1e-3[Pa*s]'",
+        "n_pows_mat": "1|1,'from_mat'",
+        "n_pows": "1|1,'1'",
+        "tau_half_mat": "1|1,'from_mat'",
+        "tau_half": "1|1,'1[N/m^2]'",
+        "a_e_mat": "1|1,'from_mat'",
+        "a_e": "1|1,'2'",
+        "mu0e_mat": "1|1,'from_mat'",
+        "mu0e": "1|1,'1e-3[Pa*s]'",
+        "m_powhb_mat": "1|1,'from_mat'",
+        "m_powhb": "1|1,'1e-3[Pa*s]'",
+        "n_powhb_mat": "1|1,'from_mat'",
+        "n_powhb": "1|1,'1'",
+        "tau_yhb_mat": "1|1,'from_mat'",
+        "tau_yhb": "1|1,'0[N/m^2]'",
+        "mu_pc_mat": "1|1,'from_mat'",
+        "mu_pc": "1|1,'1e-3[Pa*s]'",
+        "tau_yc_mat": "1|1,'from_mat'",
+        "tau_yc": "1|1,'0[N/m^2]'",
+        "tau_tr_mat": "1|1,'from_mat'",
+        "tau_tr": "1|1,'1[N/m^2]'",
+        "mu0c_mat": "1|1,'from_mat'",
+        "mu0c": "1|1,'1e-3[Pa*s]'",
+        "mu_infc_mat": "1|1,'from_mat'",
+        "mu_infc": "1|1,'0[Pa*s]'",
+        "n_c_mat": "1|1,'from_mat'",
+        "n_c": "1|1,'1'",
+        "mu_DK_mat": "1|1,'from_mat'",
+        "mu_DK": "1|1,'1e-3[Pa*s]'",
+        "lam_DK_mat": "1|1,'from_mat'",
+        "lam_DK": "1|1,'0[s]'",
+        "tau_yDK_mat": "1|1,'from_mat'",
+        "tau_yDK": "1|1,'0[N/m^2]'",
+        "m_powrs_mat": "1|1,'from_mat'",
+        "m_powrs": "1|1,'1e-3[Pa*s]'",
+        "n_powrs_mat": "1|1,'from_mat'",
+        "n_powrs": "1|1,'1'",
+        "tau_yrs_mat": "1|1,'from_mat'",
+        "tau_yrs": "1|1,'0[N/m^2]'",
+        "thermalFunction": "1|1,'none'",
+        "Twlf": "1|1,'293.15[K]'",
+        "C1wlf": "1|1,'8.86'",
+        "C2wlf": "1|1,'51.6[K]'",
+        "T0": "1|1,'293.15[K]'",
+        "Q": "1|1,'0'",
+        "be": "1|1,'0'",
+        "alphaT": "1|1,'1'",
+        "shift_temperature_src": "1|1,'userdef'",
+        "shift_temperature": "1|1,'spf.Tref'",
+        "streamlinens": "1|1,'0'",
+        "crosswindns": "1|1,'0'",
+        "minput_pressure_src": "1|1,'userdef'",
+        "minput_pressure": "1|1,'1[atm]'",
+        "minput_electricfield_src": "1|1,'userdef'",
+        "minput_electricfield": "3|1,'0'|1,'0'|1,'0'",
+        "minput_magneticfield_src": "1|1,'userdef'",
+        "minput_magneticfield": "3|1,'0'|1,'0'|1,'0'",
+        "minput_magneticfluxdensity_src": "1|1,'userdef'",
+        "minput_magneticfluxdensity": "3|1,'0'|1,'0'|1,'0'",
+        "minput_velocity_src": "1|1,'userdef'",
+        "minput_velocity": "3|1,'0'|1,'0'|1,'0'",
+        "minput_frequency_src": "1|1,'userdef'",
+        "minput_frequency": "1|1,'root.freq'",
+        "minput_stress_src": "1|1,'userdef'",
+        "minput_stress": "9|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'",
+        "minput_effectiveplasticstrain_src": "1|1,'userdef'",
+        "minput_effectiveplasticstrain": "1|1,'0'",
+        "minput_strainreferencetemperature_src": "1|1,'userdef'",
+        "minput_strainreferencetemperature": "1|1,'293.15[K]'",
+        "minput_concentration_src": "1|1,'userdef'",
+        "minput_concentration": "1|1,'0'",
+        "minput_numberdensity_src": "1|1,'userdef'",
+        "minput_numberdensity": "1|1,'0'",
+        "minput_relativehumidity_src": "1|1,'userdef'",
+        "minput_relativehumidity": "1|1,'0'",
+        "minput_currentdensity_src": "1|1,'userdef'",
+        "minput_currentdensity": "3|1,'0'|1,'0'|1,'0'",
+        "minput_shiftedmagneticfield_src": "1|1,'userdef'",
+        "minput_shiftedmagneticfield": "3|1,'0'|1,'0'|1,'0'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'"
+      },
+      "selection": [
+        {
+          "dim": "3",
+          "hDim": "3",
+          "geom": "/geom/geom1"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "init1",
+      "op": "init",
+      "values": {
+        "u_init": "3|1,'0'|1,'0'|1,'0'",
+        "p_init": "1|1,'0'",
+        "nutilde_init": "1|1,'spf.nutildeinit'",
+        "G_init": "1|1,'spf.G0'",
+        "k_init": "1|1,'spf.kinit'",
+        "ep_init": "1|1,'spf.epinit'",
+        "om_init": "1|1,'spf.omInit'",
+        "yPlus_init": "1|1,'spf.yPlusinit'",
+        "uPlus_init": "1|1,'spf.uPlusinit'",
+        "zeta_init": "1|1,'2/3'",
+        "alpha_init": "1|1,'1'",
+        "gamma_init": "1|1,'1'",
+        "R_init": "9|1,'(2/3)*spf.kinit'|1,'0'|1,'0'|1,'0'|1,'(2/3)*spf.kinit'|1,'0'|1,'0'|1,'0'|1,'(2/3)*spf.kinit'",
+        "CompensateForHydrostaticPressureApproximation": "1|1,'1'",
+        "CompensateForHydrostaticPressure": "1|1,'1'",
+        "coordinateSystem": "1|1,'GlobalSystem'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'"
+      },
+      "selection": [
+        {
+          "dim": "3",
+          "hDim": "3",
+          "geom": "/geom/geom1"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "wallbc1",
+      "op": "WallBC",
+      "values": {
+        "BoundaryCondition": "1|1,'NoSlip'",
+        "uleak": "3|1,'0'|1,'0'|1,'0'",
+        "UseViscousSlip": "1|1,'0'",
+        "UseThermalCreep": "1|1,'0'",
+        "SlipLengthOption": "1|1,'userdef'",
+        "Ls": "1|1,'1e-7[m]'",
+        "alphav": "1|1,'0.9'",
+        "lambda": "1|1,'1e-6[m]'",
+        "sigmat": "1|1,'0.75'",
+        "ElectroosmoticOption": "1|1,'userdef'",
+        "mueo": "1|1,'7e-8[m^2/(V*s)]'",
+        "zeta": "1|1,'(-0.1)[V]'",
+        "epsilonr": "1|1,'80'",
+        "T_src": "1|1,'userdef'",
+        "T": "1|1,'293.15[K]'",
+        "E_src": "1|1,'userdef'",
+        "E": "3|1,'0'|1,'0'|1,'0'",
+        "utr": "3|1,'0'|1,'0'|1,'0'",
+        "uvwwall": "3|1,'0'|1,'0'|1,'0'",
+        "SlidingWall": "1|1,'0'",
+        "TranslationalVelocityOption": "1|1,'AutomaticFromFrame'",
+        "constraintOptions": "1|1,'auto'",
+        "constraintType": "1|1,'unidirectionalConstraint'",
+        "constraintMethod": "1|1,'elemental'",
+        "ApplyWallRoughness": "1|1,'0'",
+        "RoughnessModel": "1|1,'SandRoughness'",
+        "kseq": "1|1,'3.2[um]'",
+        "ks": "1|1,'3.2[um]'",
+        "Cs": "1|1,'0.26'",
+        "NavierSlip": "1|1,'hmin'",
+        "beta": "1|1,'1[mm]'",
+        "beta_factor": "1|1,'0.5'",
+        "tau_ref": "1|1,'1[N/m^2]'",
+        "m": "1|1,'1'",
+        "IncludeUtrInNavierSlipForce": "1|1,'0'",
+        "tau_y": "1|1,'1[N/m^2]'",
+        "k1": "1|1,'1[m/s]'",
+        "k2": "1|1,'1[1/Pa]'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'",
+        "pairContrib": "1|1,'fallback'"
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "grav1",
+      "op": "Gravity",
+      "values": {
+        "g": "3|1,'0'|1,'0'|1,'-g_const'",
+        "buoyancyInducedTurbulence": "1|1,'0'",
+        "buoyancyContribution": "1|1,'Automatic'",
+        "ScT": "1|1,'1'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "dcont1",
+      "op": "Continuity",
+      "values": {
+        "continuityConditions": "1|1,'velocityAndPorosityCorrectedStress'",
+        "pressureLossModel": "1|1,'userDef'",
+        "K_expansion_loss": "1|1,'1'",
+        "K_contraction_loss": "1|1,'0.5'",
+        "venaContractaModel": "1|1,'userDef'",
+        "c_vc": "1|1,'0.5'",
+        "c_vc_ll": "1|1,'0.63'",
+        "n_vc": "1|1,'3'",
+        "kJumpnPLossInclude": "1|1,'0'",
+        "K_k_conversion": "1|1,'1'",
+        "epJumpPLossInclude": "1|1,'0'",
+        "K_ep_conversion": "1|1,'1.44'",
+        "omJumpPLossInclude": "1|1,'0'",
+        "K_om_conversion": "1|1,'0.44'",
+        "constraintOptions": "1|1,'nitscheConstraints'",
+        "constraintType": "1|1,'symmetricConstraint'",
+        "constraintMethod": "1|1,'elemental'",
+        "pairSelection": "1|1,'all'",
+        "pairs": "0",
+        "pairsList": "1|1,'0'",
+        "pairDisconnect": "1|1,'0'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'"
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "inl1",
+      "op": "InletBoundary",
+      "values": {
+        "BoundaryCondition": "1|1,'Pressure'",
+        "multipleInlets": "1|1,'1'",
+        "ComponentWise": "1|1,'NormalInflowVelocity'",
+        "U0in": "1|1,'0'",
+        "u0": "3|1,'0'|1,'0'|1,'0'",
+        "includeSyntheticTurb": "1|1,'0'",
+        "p0": "1|1,'1000000.0[Pa]'",
+        "SuppressBackflow": "1|1,'1'",
+        "FlowDirection": "1|1,'NormalFlow'",
+        "d_u": "3|1,'1'|1,'0'|1,'0'",
+        "AverageTotalPressure": "1|1,'0'",
+        "PressureType": "1|1,'StaticPressure'",
+        "CompensateForHydrostaticPressureApproximation": "1|1,'1'",
+        "CompensateForHydrostaticPressure": "1|1,'1'",
+        "LaminarInflowOption": "1|1,'Uav'",
+        "Uav": "1|1,'0'",
+        "V0": "1|1,'0'",
+        "p0_entr": "1|1,'0'",
+        "CompensateForHydrostaticPressureApproximationIO": "1|1,'1'",
+        "CompensateForHydrostaticPressureIO": "1|1,'1'",
+        "Lentr": "1|1,'1'",
+        "ConstrainEndPointsToZero": "1|1,'0'",
+        "FullyDevelopedFlowOption": "1|1,'Uav'",
+        "Uavfdf": "1|1,'0'",
+        "V0fdf": "1|1,'0'",
+        "p0avfdf": "1|1,'0'",
+        "CompensateForHydrostaticPressureApproximationfdf": "1|1,'1'",
+        "CompensateForHydrostaticPressurefdf": "1|1,'1'",
+        "MassFlowType": "1|1,'MassFlowRate'",
+        "mfr": "1|1,'1e-5[kg/s]'",
+        "StandardFlowRateDefinedBy": "1|1,'StandardRho'",
+        "stdmfr": "1|1,'1e-6[m^3/s]'",
+        "mnst": "1|1,'0.0224136[m^3/mol]'",
+        "Pst": "1|1,'1[atm]'",
+        "Tst": "1|1,'273.15[K]'",
+        "sccmmfr": "1|1,'100'",
+        "Mf_src": "1|1,'userdef'",
+        "Mf": "1|1,'0'",
+        "Mn_src": "1|1,'userdef'",
+        "Mn": "1|1,'0.032[kg/mol]'",
+        "RANSVarOption": "1|1,'SpecifyTurbulentLengthScaleAndIntensity'",
+        "RANSAnisotropyOption": "1|1,'IsotropicTurbulence'",
+        "IT_list": "1|1,'lower_end_fully_turbulent'",
+        "LT_list": "1|1,'geometry_based'",
+        "IT": "1|1,'spf.IT_init'",
+        "LT": "1|1,'spf.LT_init'",
+        "Uref": "1|1,'1[m/s]'",
+        "k0": "1|1,'spf.k0_init'",
+        "ep0": "1|1,'spf.ep0_init'",
+        "om0": "1|1,'spf.om0_init'",
+        "nutilde0": "1|1,'3*spf.nu'",
+        "zeta0": "1|1,'spf.zeta0_init'",
+        "zeta0_aniso": "1|1,'2/3'",
+        "alpha0": "1|1,'spf.alpha0_init'",
+        "gamma0": "1|1,'spf.gamma0_init'",
+        "N": "1|1,'100'",
+        "useRandomSeed": "1|1,'1'",
+        "phys.randomSeed": "1|1,'113013'",
+        "RSMAnisotropyOption": "1|1,'IsotropicTurbulence'",
+        "R0": "9|1,'(2/3)*spf.k0_init'|1,'0'|1,'0'|1,'0'|1,'(2/3)*spf.k0_init'|1,'0'|1,'0'|1,'0'|1,'(2/3)*spf.k0_init'",
+        "a0": "9|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'|1,'0'",
+        "constraintOptions": "1|1,'pointwiseConstraints'",
+        "constraintType": "1|1,'unidirectionalConstraint'",
+        "constraintMethod": "1|1,'elemental'",
+        "xi0": "1|1,'1'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'",
+        "pairContrib": "1|1,'fallback'"
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1",
+          "entities": "-104,-1,1,5,7,8,9,10,12,13,16,17,18,19,20,21,22,23,24,25,26,27"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "out1",
+      "op": "OutletBoundary",
+      "values": {
+        "BoundaryCondition": "1|1,'Pressure'",
+        "multipleInlets": "1|1,'1'",
+        "p0": "1|1,'100000.0[Pa]'",
+        "NormalFlow": "1|1,'0'",
+        "SuppressBackflow": "1|1,'1'",
+        "AverageTotalPressure": "1|1,'1'",
+        "PressureType": "1|1,'StaticPressure'",
+        "CompensateForHydrostaticPressureApproximation": "1|1,'1'",
+        "CompensateForHydrostaticPressure": "1|1,'1'",
+        "ComponentWise": "1|1,'NormalOutflowVelocity'",
+        "U0out": "1|1,'0'",
+        "u0": "3|1,'0'|1,'0'|1,'0'",
+        "LaminarOutflowOption": "1|1,'Uav'",
+        "Uav": "1|1,'0'",
+        "V0": "1|1,'0'",
+        "Lexit": "1|1,'1'",
+        "p0_exit": "1|1,'0'",
+        "CompensateForHydrostaticPressureApproximationIO": "1|1,'1'",
+        "CompensateForHydrostaticPressureIO": "1|1,'1'",
+        "ConstrainEndPointsToZero": "1|1,'0'",
+        "FullyDevelopedFlowOption": "1|1,'p0av'",
+        "Uavfdf": "1|1,'0'",
+        "V0fdf": "1|1,'0'",
+        "p0avfdf": "1|1,'0'",
+        "CompensateForHydrostaticPressureApproximationfdf": "1|1,'1'",
+        "CompensateForHydrostaticPressurefdf": "1|1,'1'",
+        "constraintOptions": "1|1,'pointwiseConstraints'",
+        "constraintType": "1|1,'unidirectionalConstraint'",
+        "constraintMethod": "1|1,'elemental'",
+        "MassFlowType": "1|1,'MassFlowRate'",
+        "mfr": "1|1,'1e-5[kg/s]'",
+        "StandardFlowRateDefinedBy": "1|1,'StandardRho'",
+        "stdmfr": "1|1,'1e-6[m^3/s]'",
+        "mnst": "1|1,'0.0224136[m^3/mol]'",
+        "Pst": "1|1,'1[atm]'",
+        "Tst": "1|1,'273.15[K]'",
+        "sccmmfr": "1|1,'100'",
+        "Mf_src": "1|1,'userdef'",
+        "Mf": "1|1,'0'",
+        "Mn_src": "1|1,'userdef'",
+        "Mn": "1|1,'0.032[kg/mol]'",
+        "xi0": "1|1,'1'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'",
+        "pairContrib": "1|1,'fallback'"
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1",
+          "entities": "-104,-1,73,74,75,76,78,79,80,81,82,83,84,85,86,87,88,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "pc1",
+      "op": "PeriodicFlowCondition",
+      "values": {
+        "PeriodicFlowConditionUserInput": "1|1,'PressureDifference'",
+        "pdiff": "1|1,'0'",
+        "mf": "1|1,'0'",
+        "constraintOptions": "1|1,'nitscheConstraints'",
+        "constraintType": "1|1,'symmetricConstraint'",
+        "constraintMethod": "1|1,'elemental'",
+        "TransformationMethod": "1|1,'automatic'",
+        "manualDestinationSelection": "1|1,'0'",
+        "splitPeriodicConditionSelections": "1|1,'0'",
+        "TransformationMethod_dst": "1|1,'GlobalSystem'",
+        "nonlinearEntities": "1|0",
+        "meshSimilarity": "1|1,'off'",
+        "meshSimilarityTol": "1|1,'1e-3'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'"
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1",
+          "entities": "-104,-1,2,6,36,37,47,48,54,55,64,65"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsFeature",
+      "tag": "wall2",
+      "op": "WallBC",
+      "values": {
+        "BoundaryCondition": "1|1,'NoSlip'",
+        "uleak": "3|1,'0'|1,'0'|1,'0'",
+        "UseViscousSlip": "1|1,'0'",
+        "UseThermalCreep": "1|1,'0'",
+        "SlipLengthOption": "1|1,'userdef'",
+        "Ls": "1|1,'1e-7[m]'",
+        "alphav": "1|1,'0.9'",
+        "lambda": "1|1,'1e-6[m]'",
+        "sigmat": "1|1,'0.75'",
+        "ElectroosmoticOption": "1|1,'userdef'",
+        "mueo": "1|1,'7e-8[m^2/(V*s)]'",
+        "zeta": "1|1,'(-0.1)[V]'",
+        "epsilonr": "1|1,'80'",
+        "T_src": "1|1,'userdef'",
+        "T": "1|1,'293.15[K]'",
+        "E_src": "1|1,'userdef'",
+        "E": "3|1,'0'|1,'0'|1,'0'",
+        "utr": "3|1,'-omega*y'|1,'omega*x'|1,'0'",
+        "uvwwall": "3|1,'0'|1,'0'|1,'0'",
+        "SlidingWall": "1|1,'0'",
+        "TranslationalVelocityOption": "1|1,'Manual'",
+        "constraintOptions": "1|1,'auto'",
+        "constraintType": "1|1,'unidirectionalConstraint'",
+        "constraintMethod": "1|1,'elemental'",
+        "ApplyWallRoughness": "1|1,'0'",
+        "RoughnessModel": "1|1,'SandRoughness'",
+        "kseq": "1|1,'3.2[um]'",
+        "ks": "1|1,'3.2[um]'",
+        "Cs": "1|1,'0.26'",
+        "NavierSlip": "1|1,'hmin'",
+        "beta": "1|1,'1[mm]'",
+        "beta_factor": "1|1,'0.5'",
+        "tau_ref": "1|1,'1[N/m^2]'",
+        "m": "1|1,'1'",
+        "IncludeUtrInNavierSlipForce": "1|1,'0'",
+        "tau_y": "1|1,'1[N/m^2]'",
+        "k1": "1|1,'1[m/s]'",
+        "k2": "1|1,'1[1/Pa]'",
+        "StudyStep": "1|1,'stdt/time'",
+        "showPhysicsSymbols": "1|1,'1'",
+        "pairContrib": "1|1,'fallback'"
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1",
+          "entities": "-104,-1,4,14,28,29,30,31,32,33,34,35,38,39,40,41,42,43,44,45,46,50,51,52,53,56,57,58,59,60,61,62,63,66,67,68,70,71,72"
+        }
+      ]
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "PhysicsSymbols",
+      "op": null,
+      "values": {
+        "PhysicsSymbols": "1|1,'0'",
+        "physicsSymbolButtons": "1|1,'0'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "ShapeProperty",
+      "op": null,
+      "values": {
+        "order_fluid": "1|1,'1'",
+        "boundaryFlux_velocity": "1|1,'0'",
+        "boundaryFluxSmooth_velocity": "1|1,'1'",
+        "hiddenRowLabels": "20|1,'速度场'|1,'压力'|1,'湍动能'|1,'湍流耗散率'|1,'比耗散率'|1,'壁距离倒数'|1,'校正速度场'|1,'校正压力'|1,'无衰减湍流运动黏度'|1,'无量纲壁距离'|1,'无量纲切向速度'|1,'湍流相对波动'|1,'椭圆混合函数'|1,'间歇性'|1,'运动雷诺应力，uu'|1,'运动雷诺应力，vv'|1,'运动雷诺应力，ww'|1,'运动雷诺应力，uv'|1,'运动雷诺应力，uw'|1,'运动雷诺应力，vw'",
+        "valueType": "20|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'|1,'real'",
+        "frame": "1|1,'spatial'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "EquationForm",
+      "op": null,
+      "values": {
+        "form": "1|1,'Automatic'",
+        "freq_src": "1|1,'fromSolver'",
+        "freq": "1|1,'1[kHz]'",
+        "showAllModelInputs": "1|1,'0'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "PhysicalModelProperty",
+      "op": null,
+      "values": {
+        "StokesFlowProp": "1|1,'0'",
+        "Compressibility": "1|1,'Incompressible'",
+        "textCompressibilityMixtureModel": "1|1,'“混合物模型”多物理场耦合仅限于不可压缩流动'",
+        "textCompressibilityMixtureModel2": "1|1,'“不可压缩流动”选项不适用于“混合物模型”多物理场耦合'",
+        "EnablePorousMediaDomains": "1|1,'0'",
+        "IncludeGravity": "1|1,'0'",
+        "UseReducedPressure": "1|1,'0'",
+        "PressurePoissonEquation": "1|1,'0'",
+        "ViscoelasticFlow": "1|1,'0'",
+        "rref": "3|1,'0'|1,'0'|1,'0'",
+        "BackCompState": "1|1,'3'",
+        "isBrinkman": "1|1,'0'",
+        "PorousWallTreatment": "1|1,'PorousSlip'",
+        "PorousSlipPressureGradientFormulation": "1|1,'0'",
+        "Tref_src": "1|1,'userdef'",
+        "Tref": "1|1,'293.15[K]'",
+        "pref": "1|1,'1[atm]'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "TurbulenceModelProperty",
+      "op": null,
+      "values": {
+        "Ceps1": "1|1,'1.44'",
+        "Ceps2": "1|1,'1.92'",
+        "C_mu": "1|1,'0.09'",
+        "sigmak": "1|1,'1.0'",
+        "sigmaeps": "1|1,'1.3'",
+        "lowReCeps1": "1|1,'1.5'",
+        "lowReCeps2": "1|1,'1.9'",
+        "lowResigmak": "1|1,'1.4'",
+        "lowResigmaeps": "1|1,'1.5'",
+        "B": "1|1,'5.2'",
+        "cb1": "1|1,'0.1355'",
+        "cb2": "1|1,'0.622'",
+        "cv1": "1|1,'7.1'",
+        "cw2": "1|1,'0.3'",
+        "cw3": "1|1,'2'",
+        "sigmanu": "1|1,'2/3'",
+        "kappavSA": "1|1,'0.41'",
+        "CRot": "1|1,'2'",
+        "alphakom": "1|1,'13/25'",
+        "sigmaks": "1|1,'1/2'",
+        "sigmaom": "1|1,'1/2'",
+        "beta0": "1|1,'9/125'",
+        "beta0s": "1|1,'9/100'",
+        "kappav": "1|1,'0.41'",
+        "a1": "1|1,'0.31'",
+        "beta1": "1|1,'0.075'",
+        "beta2": "1|1,'0.0828'",
+        "gamma1": "1|1,'5/9'",
+        "gamma2": "1|1,'0.44'",
+        "sigmak1": "1|1,'0.85'",
+        "sigmak2": "1|1,'1.0'",
+        "sigmaom1": "1|1,'0.5'",
+        "sigmaom2": "1|1,'0.856'",
+        "kappaA": "1|1,'0.402'",
+        "BA": "1|1,'6.59'",
+        "kappaL": "1|1,'0.417'",
+        "Elvel": "1|1,'8.6'",
+        "C_mu_v2f": "1|1,'0.22'",
+        "C_tau": "1|1,'6'",
+        "C_eta": "1|1,'86'",
+        "C_L": "1|1,'0.164'",
+        "C1": "1|1,'1.7'",
+        "C2": "1|1,'1.2'",
+        "Ceps1_v2f": "1|1,'1.44'",
+        "Ceps2_v2f": "1|1,'1.83'",
+        "A0": "1|1,'4'",
+        "A1": "1|1,'0.04'",
+        "RkepsC2": "1|1,'1.9'",
+        "sigmaeps_Rkeps": "1|1,'1.2'",
+        "sigmak_v2f": "1|1,'1'",
+        "sigmaeps_v2f": "1|1,'1.22'",
+        "sigmazeta_v2f": "1|1,'1'",
+        "beta0W": "1|1,'0.0708'",
+        "sigmas": "1|1,'0.6'",
+        "c1_PS": "1|1,'1.8'",
+        "c2_PS": "1|1,'10/19'",
+        "alphaom_om": "1|1,'0.5556'",
+        "alphaom_ep": "1|1,'0.44'",
+        "betaom_om": "1|1,'0.075'",
+        "betaom_ep": "1|1,'0.0828'",
+        "sigmaom_om": "1|1,'0.5'",
+        "sigmaom_ep": "1|1,'0.856'",
+        "sigmad_om": "1|1,'0'",
+        "sigmad_ep": "1|1,'1.712'",
+        "c1_PS_om": "1|1,'1.8'",
+        "c1_PS_ep": "1|1,'1.7'",
+        "c1Star_PS_om": "1|1,'0'",
+        "c1Star_PS_ep": "1|1,'0.9'",
+        "c2_PS_LRR": "1|1,'0.52'",
+        "c2_PS_om": "1|1,'0'",
+        "c2_PS_ep": "1|1,'1.05'",
+        "c3_PS": "1|1,'0.8'",
+        "c3Star_PS_om": "1|1,'0'",
+        "c3Star_PS_ep": "1|1,'0.65'",
+        "c4_PS_om": "1|1,'((9*0.52)+6)/11'",
+        "c4_PS_ep": "1|1,'0.625'",
+        "c5_PS_om": "1|1,'(10-(7*0.52))/11'",
+        "c5_PS_ep": "1|1,'0.2'",
+        "D_om": "1|1,'0.75*0.09'",
+        "D_ep": "1|1,'0.22'",
+        "c_e2": "1|1,'50'",
+        "c_a2": "1|1,'0.06'",
+        "sigma_gamma": "1|1,'1'",
+        "C_TU1": "1|1,'100'",
+        "C_TU2": "1|1,'1000'",
+        "C_TU3": "1|1,'1'",
+        "C_PG1": "1|1,'14.68'",
+        "C_PG2": "1|1,'-7.34'",
+        "C_PG3": "1|1,'0'",
+        "C_PG1_lim": "1|1,'1.5'",
+        "C_PG2_lim": "1|1,'3'",
+        "C_k": "1|1,'1'",
+        "C_SEP": "1|1,'1'",
+        "Re_thetac_lim": "1|1,'1100'",
+        "TurbulenceModel": "1|1,'keps'",
+        "WallTreatment": "1|1,'Automatic'",
+        "editTurbulenceModelParameters": "1|1,'0'",
+        "includeTransitionModeling": "1|1,'0'",
+        "RSMTurbulenceModel": "1|1,'WilcoxRSM'",
+        "RSMWallTreatment": "1|1,'LowReynoldsNumber'",
+        "editRSMTurbulenceModelParameters": "1|1,'0'",
+        "LESModel": "1|1,'RBVM'",
+        "Cvisc": "1|1,'0.0740'",
+        "Cs": "1|1,'0.1'",
+        "editLESModelParameters": "1|1,'0'",
+        "LESWallTreatment": "1|1,'LowReynoldsNumber'",
+        "Cdes": "1|1,'1'",
+        "DESTurbulenceModel": "1|1,'SpalartAllmaras'",
+        "DESWallTreatment": "1|1,'Automatic'",
+        "editDESModelParameters": "1|1,'0'",
+        "TurbulenceModelType": "1|1,'None'",
+        "ThermalTurbType": "1|1,'KaysCrawford'",
+        "ThermalWallFunction": "1|1,'Standard'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "ConsistentStabilization",
+      "op": null,
+      "values": {
+        "StreamlineDiffusionOldForm": "1|1,'0'",
+        "StreamlineDiffusion": "1|1,'1'",
+        "CrosswindDiffusion": "1|1,'1'",
+        "RANSStreamlineDiffusion": "1|1,'1'",
+        "RANSCrosswindDiffusion": "1|1,'1'",
+        "CrosswindDiffusionOldFormNS": "1|1,'0'",
+        "ck": "1|1,'1'",
+        "CrosswindDiffusionOldFormRANS": "1|1,'0'",
+        "ck_RANS": "1|1,'1'",
+        "useDynamicSubgridTimescale": "1|1,'1'",
+        "limitTimeStepInStabilization": "1|1,'0'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "InconsistentStabilization",
+      "op": null,
+      "values": {
+        "IsotropicDiffusion": "1|1,'0'",
+        "delid": "1|1,'0.25'",
+        "RANSIsotropicDiffusion": "1|1,'0'",
+        "delidRANS": "1|1,'0.25'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "AdvancedSettingProperty",
+      "op": null,
+      "values": {
+        "UsePseudoTime": "1|1,'0'",
+        "PseudoTimeSetting": "1|1,'Automatic'",
+        "CFLNumbExpr": "1|1,'Automatic'",
+        "locCFL": "1|1,'spf.localCFLvalue'",
+        "UScale": "1|1,'1[m/s]'",
+        "lScaleFact": "1|1,'0.035'",
+        "viscScale": "1|1,'5e-6[m^2/s]'",
+        "useBNS": "1|1,'0'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "NormalVector",
+      "op": null,
+      "values": {},
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "PropertyEnablerProp",
+      "op": null,
+      "values": {
+        "allowOutOfPlaneProp": "1|1,'1'",
+        "allowRadiationProp": "1|1,'1'",
+        "allowStokesProp": "1|1,'1'",
+        "allowTurbProp": "1|1,'1'",
+        "allowMaxwellStefan": "1|1,'1'"
+      },
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "EquationDisplayMAINSinglePhaseFlow",
+      "op": null,
+      "values": {},
+      "selection": []
+    },
+    {
+      "class": "PhysicsProp",
+      "tag": "StudyStep",
+      "op": null,
+      "values": {
+        "StudyStep": "1|1,'stdt/time'"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "p0",
+      "op": "Polygon",
+      "values": {
+        "p:source": "table",
+        "p:table": "62|2,'55.19596519293917','-5.801329711354768'|2,'55.24448900937843','-5.319439264872431'|2,'55.288805744091874','-4.837143722495028'|2,'55.328912022188604','-4.354479812895394'|2,'55.36480478942024','-3.871484292798954'|2,'55.39648131241361','-3.3881939441845565'|2,'55.42393917887885','-2.9046455714833828'|2,'55.447176297793106','-2.420875998776148'|2,'55.46619089955981','-1.9369220669888039'|2,'55.480981536143425','-1.45282063108696'|2,'55.49154708117972','-0.9686085572692349'|2,'55.49788673006151','-0.48432272015975336'|2,'55.5','0'|2,'55.49788673006151','0.48432272015975336'|2,'55.49154708117972','0.9686085572692349'|2,'55.480981536143425','1.45282063108696'|2,'55.46619089955981','1.9369220669888039'|2,'55.447176297793106','2.420875998776148'|2,'55.42393917887885','2.9046455714833828'|2,'55.39648131241361','3.3881939441845565'|2,'55.36480478942024','3.871484292798954'|2,'55.328912022188604','4.354479812895394'|2,'55.288805744091874','4.837143722495028'|2,'55.24448900937843','5.319439264872431'|2,'55.19596519293917','5.801329711354768'|2,'55.19596519293917','5.801329711354768'|2,'53.206921402202624','5.59227278481946'|2,'51.21787761146607','5.383215858284154'|2,'49.22883382072953','5.174158931748847'|2,'47.23979002999298','4.96510200521354'|2,'45.250746239256436','4.756045078678233'|2,'45.250746239256436','4.756045078678233'|2,'45.29052702570664','4.3609817396701915'|2,'45.32685876317442','3.9655862950184466'|2,'45.35973868485732','3.569888855616945'|2,'45.389164286822','3.1739195553577013'|2,'45.41513332819495','2.777708548835988'|2,'45.43764383133311','2.3812860090539445'|2,'45.45669408197453','1.984682125122788'|2,'45.472282629368856','1.587927099963794'|2,'45.484408286387854','1.1910511480082284'|2,'45.4930701296158','0.7940844928963998'|2,'45.498267499419796','0.39705736517601403'|2,'45.5','0'|2,'45.498267499419796','-0.39705736517601403'|2,'45.4930701296158','-0.7940844928963998'|2,'45.484408286387854','-1.1910511480082284'|2,'45.472282629368856','-1.587927099963794'|2,'45.45669408197453','-1.984682125122788'|2,'45.43764383133311','-2.3812860090539445'|2,'45.41513332819495','-2.777708548835988'|2,'45.389164286822','-3.1739195553577013'|2,'45.35973868485732','-3.569888855616945'|2,'45.32685876317442','-3.9655862950184466'|2,'45.29052702570664','-4.3609817396701915'|2,'45.250746239256436','-4.756045078678233'|2,'45.250746239256436','-4.756045078678233'|2,'47.23979002999298','-4.96510200521354'|2,'49.22883382072953','-5.174158931748847'|2,'51.21787761146607','-5.383215858284154'|2,'53.206921402202624','-5.59227278481946'|2,'55.19596519293917','-5.801329711354768'",
+        "p:x": "",
+        "p:y": "",
+        "p:segid": "1|61,'1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20','21','22','23','24','25','26','27','28','29','30','31','32','33','34','35','36','37','38','39','40','41','42','43','44','45','46','47','48','49','50','51','52','53','54','55','56','57','58','59','60','61'",
+        "p:segvtxvalid": "62|2,'55.19596519293917','-5.801329711354768'|2,'55.24448900937843','-5.319439264872431'|2,'55.288805744091874','-4.837143722495028'|2,'55.328912022188604','-4.354479812895394'|2,'55.36480478942024','-3.871484292798954'|2,'55.39648131241361','-3.3881939441845565'|2,'55.42393917887885','-2.9046455714833828'|2,'55.447176297793106','-2.420875998776148'|2,'55.46619089955981','-1.9369220669888039'|2,'55.480981536143425','-1.45282063108696'|2,'55.49154708117972','-0.9686085572692349'|2,'55.49788673006151','-0.48432272015975336'|2,'55.5','0'|2,'55.49788673006151','0.48432272015975336'|2,'55.49154708117972','0.9686085572692349'|2,'55.480981536143425','1.45282063108696'|2,'55.46619089955981','1.9369220669888039'|2,'55.447176297793106','2.420875998776148'|2,'55.42393917887885','2.9046455714833828'|2,'55.39648131241361','3.3881939441845565'|2,'55.36480478942024','3.871484292798954'|2,'55.328912022188604','4.354479812895394'|2,'55.288805744091874','4.837143722495028'|2,'55.24448900937843','5.319439264872431'|2,'55.19596519293917','5.801329711354768'|2,'55.19596519293917','5.801329711354768'|2,'53.206921402202624','5.59227278481946'|2,'51.21787761146607','5.383215858284154'|2,'49.22883382072953','5.174158931748847'|2,'47.23979002999298','4.96510200521354'|2,'45.250746239256436','4.756045078678233'|2,'45.250746239256436','4.756045078678233'|2,'45.29052702570664','4.3609817396701915'|2,'45.32685876317442','3.9655862950184466'|2,'45.35973868485732','3.569888855616945'|2,'45.389164286822','3.1739195553577013'|2,'45.41513332819495','2.777708548835988'|2,'45.43764383133311','2.3812860090539445'|2,'45.45669408197453','1.984682125122788'|2,'45.472282629368856','1.587927099963794'|2,'45.484408286387854','1.1910511480082284'|2,'45.4930701296158','0.7940844928963998'|2,'45.498267499419796','0.39705736517601403'|2,'45.5','0'|2,'45.498267499419796','-0.39705736517601403'|2,'45.4930701296158','-0.7940844928963998'|2,'45.484408286387854','-1.1910511480082284'|2,'45.472282629368856','-1.587927099963794'|2,'45.45669408197453','-1.984682125122788'|2,'45.43764383133311','-2.3812860090539445'|2,'45.41513332819495','-2.777708548835988'|2,'45.389164286822','-3.1739195553577013'|2,'45.35973868485732','-3.569888855616945'|2,'45.32685876317442','-3.9655862950184466'|2,'45.29052702570664','-4.3609817396701915'|2,'45.250746239256436','-4.756045078678233'|2,'45.250746239256436','-4.756045078678233'|2,'47.23979002999298','-4.96510200521354'|2,'49.22883382072953','-5.174158931748847'|2,'51.21787761146607','-5.383215858284154'|2,'53.206921402202624','-5.59227278481946'|2,'55.19596519293917','-5.801329711354768'",
+        "p:contributeto": "none",
+        "p:buildtime": "16",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:41.753058100"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "extf",
+      "op": "Extrude",
+      "values": {
+        "p:workplane": "none",
+        "p:input": null,
+        "p:designbool": "on",
+        "p:distance": "0.3",
+        "p:contributeto": "none",
+        "p:buildtime": "6",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:41.907286"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "p0",
+      "op": "Polygon",
+      "values": {
+        "p:source": "table",
+        "p:table": "20|2,'45.353857201136','-3.6438491981644723'|2,'45.776417750637194','-3.2108723699235107'|2,'46.19458390522414','-2.773649918895581'|2,'46.60835047278832','-2.332261559840653'|2,'47.017713133091796','-1.8867857261126455'|2,'47.419339388391336','-1.5432305759455873'|2,'47.790623698926645','-2.0209067878972298'|2,'48.15726239587406','-2.5021579854830773'|2,'48.51925893810586','-2.9869107040260903'|2,'48.876617423809094','-3.475092690361053'|2,'48.99837345956474','-0.3992471878695787'|2,'48.611066938655426','0.06553275785440353'|2,'48.21934683886892','0.5265989766840481'|2,'47.82321360691876','0.9838791007019604'|2,'47.42266840364322','1.4372995930124728'|2,'47.04340667238169','1.0692040492296897'|2,'46.66282345481586','0.5989031661839127'|2,'46.27758836543603','0.1324051684887837'|2,'45.88770079108411','-0.3302113940021009'|2,'45.49316090829199','-0.7888666378124488'",
+        "p:x": "",
+        "p:y": "",
+        "p:segid": "1|20,'1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20'",
+        "p:segvtxvalid": "21|2,'45.353857201136','-3.6438491981644723'|2,'45.776417750637194','-3.2108723699235107'|2,'46.19458390522414','-2.773649918895581'|2,'46.60835047278832','-2.332261559840653'|2,'47.017713133091796','-1.8867857261126455'|2,'47.419339388391336','-1.5432305759455873'|2,'47.790623698926645','-2.0209067878972298'|2,'48.15726239587406','-2.5021579854830773'|2,'48.51925893810586','-2.9869107040260903'|2,'48.876617423809094','-3.475092690361053'|2,'48.99837345956474','-0.3992471878695787'|2,'48.611066938655426','0.06553275785440353'|2,'48.21934683886892','0.5265989766840481'|2,'47.82321360691876','0.9838791007019604'|2,'47.42266840364322','1.4372995930124728'|2,'47.04340667238169','1.0692040492296897'|2,'46.66282345481586','0.5989031661839127'|2,'46.27758836543603','0.1324051684887837'|2,'45.88770079108411','-0.3302113940021009'|2,'45.49316090829199','-0.7888666378124488'|2,'45.353857201136','-3.6438491981644723'",
+        "p:contributeto": "none",
+        "p:buildtime": "2",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:42.053733500"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "p1",
+      "op": "Polygon",
+      "values": {
+        "p:source": "table",
+        "p:table": "20|2,'50.97483457865231','-1.6019487129845424'|2,'51.489916543229604','-1.0190654401218686'|2,'51.998219922318945','-0.43026144395362975'|2,'52.49974281931415','0.16432865201434746'|2,'52.994484887299926','0.7645727759600809'|2,'53.482447256810524','1.37034135253971'|2,'53.96363246689682','1.9815072489596748'|2,'54.43804439933499','2.5979457223029563'|2,'54.90568821581892','3.219534368085517'|2,'55.366570297987465','3.8461530700184596'|2,'55.01581506933862','7.315059279071759'|2,'54.595188146521885','6.66073804062854'|2,'54.16749699228893','6.011012359858314'|2,'53.73272769542941','5.366001715321502'|2,'53.29086741859373','4.725827945859413'|2,'52.84190445499293','4.0906153044986695'|2,'52.385828287852206','3.460490513736981'|2,'51.92262965276503','2.835582822244034'|2,'51.452300603103794','2.2160240630112282'|2,'50.97483457865231','1.6019487129845424'",
+        "p:x": "",
+        "p:y": "",
+        "p:segid": "1|20,'1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20'",
+        "p:segvtxvalid": "21|2,'50.97483457865231','-1.6019487129845424'|2,'51.489916543229604','-1.0190654401218686'|2,'51.998219922318945','-0.43026144395362975'|2,'52.49974281931415','0.16432865201434746'|2,'52.994484887299926','0.7645727759600809'|2,'53.482447256810524','1.37034135253971'|2,'53.96363246689682','1.9815072489596748'|2,'54.43804439933499','2.5979457223029563'|2,'54.90568821581892','3.219534368085517'|2,'55.366570297987465','3.8461530700184596'|2,'55.01581506933862','7.315059279071759'|2,'54.595188146521885','6.66073804062854'|2,'54.16749699228893','6.011012359858314'|2,'53.73272769542941','5.366001715321502'|2,'53.29086741859373','4.725827945859413'|2,'52.84190445499293','4.0906153044986695'|2,'52.385828287852206','3.460490513736981'|2,'51.92262965276503','2.835582822244034'|2,'51.452300603103794','2.2160240630112282'|2,'50.97483457865231','1.6019487129845424'|2,'50.97483457865231','-1.6019487129845424'",
+        "p:contributeto": "none",
+        "p:buildtime": "4",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:42.057326800"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "extg",
+      "op": "Extrude",
+      "values": {
+        "p:workplane": "none",
+        "p:input": null,
+        "p:designbool": "on",
+        "p:distance": "0.8",
+        "p:contributeto": "none",
+        "p:buildtime": "10",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:42.191038600"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "uni1",
+      "op": "Union",
+      "values": {
+        "p:input": null,
+        "p:intbnd": "off",
+        "p:face": "all",
+        "p:absrepairtol": "5.6E-5",
+        "p:geomrep": "cadps",
+        "p:designbool": "on",
+        "p:contributeto": "none",
+        "p:buildtime": "133",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:42.496737900"
+      },
+      "selection": []
+    },
+    {
+      "class": "GeomFeature",
+      "tag": "fin",
+      "op": "Finalize",
+      "values": {
+        "p:designbool": "on",
+        "p:repairtol": "1.0E-8",
+        "p:absrepairtol": "5.6E-7",
+        "p:geomrep": "cadps",
+        "p:buildmessage": "1|2,'“1 个实体对象”形成的联合体。','联合体包含 1 个域、104 个边界、338 条边和 236 个顶点。'",
+        "p:buildtime": "25",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T12:45:42.521414500"
+      },
+      "selection": []
+    },
+    {
+      "class": "Frame",
+      "tag": "material1",
+      "op": null,
+      "values": {},
+      "selection": []
+    },
+    {
+      "class": "Frame",
+      "tag": "spatial1",
+      "op": null,
+      "values": {},
+      "selection": []
+    },
+    {
+      "class": "Frame",
+      "tag": "geometry1",
+      "op": null,
+      "values": {},
+      "selection": []
+    },
+    {
+      "class": "Frame",
+      "tag": "mesh1",
+      "op": null,
+      "values": {},
+      "selection": []
+    },
+    {
+      "class": "MeshFeature",
+      "tag": "size",
+      "op": "MeshSizeDefault",
+      "values": {
+        "p:hmax": "0.15",
+        "p:hmin": "0.02",
+        "p:hcurve": "0.6",
+        "p:hnarrow": "0.5",
+        "p:hgrad": "1.5",
+        "p:custom": "on"
+      },
+      "selection": []
+    },
+    {
+      "class": "MeshFeature",
+      "tag": "ftet1",
+      "op": "FreeTet",
+      "values": {
+        "p:optcurved": "on",
+        "p:buildtime": "7",
+        "p:buildinfox": "on",
+        "p:buildinfo": "COMSOL 6.3.0.290 (win64)|2026-11-30T13:52:01.611985200"
+      },
+      "selection": []
+    },
+    {
+      "class": "MeshProblemFeature",
+      "tag": "info1",
+      "op": "MeshInformation",
+      "values": {
+        "p:message": "Edge_is_much_shorter_than_specified_minimum_element_size",
+        "p:coordinate": ""
+      },
+      "selection": [
+        {
+          "dim": "1",
+          "hDim": "1",
+          "geom": "/geom/geom1",
+          "entities": "-338,-1,66,68,292"
+        }
+      ]
+    },
+    {
+      "class": "MeshProblemFeature",
+      "tag": "info2",
+      "op": "MeshInformation",
+      "values": {
+        "p:message": "Face_is_much_smaller_than_specified_minimum_element_size",
+        "p:coordinate": ""
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1",
+          "entities": "-104,-1,3,4,15,77,78,89"
+        }
+      ]
+    },
+    {
+      "class": "MeshProblemFeature",
+      "tag": "info3",
+      "op": "MeshInformation",
+      "values": {
+        "p:message": "Domain_has_a_region_that_is_much_thinner_than_the_specified_minimum_element_size",
+        "p:coordswitch": "coord",
+        "p:coordinate": "1|3,'45.3539','-3.64385','0.3'"
+      },
+      "selection": [
+        {
+          "dim": "3",
+          "hDim": "3",
+          "geom": "/geom/geom1",
+          "entities": "2,1"
+        }
+      ]
+    },
+    {
+      "class": "MeshProblemFeature",
+      "tag": "info1",
+      "op": "MeshInformation",
+      "values": {
+        "p:message": "Faces_adjacent_to_a_thin_region",
+        "p:coordinate": ""
+      },
+      "selection": [
+        {
+          "dim": "2",
+          "hDim": "2",
+          "geom": "/geom/geom1",
+          "entities": "-104,-1,9"
+        }
+      ]
+    },
+    {
+      "class": "MeshProblemFeature",
+      "tag": "info2",
+      "op": "MeshInformation",
+      "values": {
+        "p:message": "Vertices_causing_a_thin_region",
+        "p:coordinate": ""
+      },
+      "selection": [
+        {
+          "dim": "0",
+          "hDim": "0",
+          "geom": "/geom/geom1",
+          "entities": "-236,-1,14"
+        }
+      ]
+    },
+    {
+      "class": "MeshProblemFeature",
+      "tag": "info4",
+      "op": "MeshInformation",
+      "values": {
+        "p:message": "Generated_X_elements_of_low_quality_The_worst_quality_is_Y_Positions_of_elements_with_lowest_quality#34#0.002928",
+        "p:coordswitch": "many",
+        "p:coordinate": "1|3,'55.3585','3.84618','0.0640067'",
+        "p:allcoordinates": "3|3,'55.3585','3.84618','0.0640067'|3,'55.3665','3.84686','0.270442'|3,'55.3665','3.84686','0.171341'",
+        "p:coordsel": "1"
+      },
+      "selection": [
+        {
+          "dim": "3",
+          "hDim": "3",
+          "geom": "/geom/geom1",
+          "entities": "2,1"
+        }
+      ]
+    },
+    {
+      "class": "SolverProblemFeature",
+      "tag": "error1",
+      "op": "SolverError",
+      "values": {
+        "p:message": "找不到一致的初始值。\r\n最后一个时步不收敛。\r\n"
+      },
+      "selection": []
+    }
+  ],
+  "geometry": {
+    "unit": "mm",
+    "domains": 1,
+    "boundaries": 104
+  },
+  "mesh": {
+    "vertex_shape": [
+      3,
+      45747
+    ],
+    "min": [
+      45.250746239256436,
+      -5.801329711354768,
+      0.0
+    ],
+    "max": [
+      55.5,
+      7.315059279071761,
+      0.8
+    ],
+    "elements": 225000
+  },
+  "measure_methods": [
+    "active",
+    "author",
+    "comments",
+    "dateCreated",
+    "dateModified",
+    "docMarker",
+    "equals",
+    "getAPIEngine",
+    "getArea",
+    "getBoundaryArea",
+    "getBoundaryVolume",
+    "getBoundingBox",
+    "getClass",
+    "getContainer",
+    "getDisplayString",
+    "getLength",
+    "getModelID",
+    "getNEntities",
+    "getNFiniteVoids",
+    "getObjectID",
+    "getObjectLocation",
+    "getPerimeter",
+    "getVolume",
+    "getVtxCoord",
+    "getVtxDistance",
+    "hashCode",
+    "help",
+    "icon",
+    "isActive",
+    "isactive",
+    "label",
+    "lastModifiedBy",
+    "model",
+    "name",
+    "notify",
+    "notifyAll",
+    "resetAuthor",
+    "resolveModelPath",
+    "scope",
+    "selection",
+    "tag",
+    "timeCreated",
+    "timeModified",
+    "toString",
+    "version",
+    "wait"
+  ],
+  "faces": [
+    {
+      "id": 1,
+      "bbox": [
+        45.25074768066406,
+        45.29052734375,
+        -4.756044864654541,
+        -4.3609819412231445,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911819039734033
+    },
+    {
+      "id": 2,
+      "bbox": [
+        45.25074768066406,
+        47.23979187011719,
+        -4.965102195739746,
+        -4.756044864654541,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001554876768
+    },
+    {
+      "id": 3,
+      "bbox": [
+        45.25074768066406,
+        55.5,
+        -5.801329612731934,
+        5.669003486633301,
+        0.0,
+        0.0
+      ],
+      "area": 81.27604639162314
+    },
+    {
+      "id": 4,
+      "bbox": [
+        45.25074768066406,
+        55.5,
+        -5.801329612731934,
+        5.669003486633301,
+        0.30000001192092896,
+        0.30000001192092896
+      ],
+      "area": 81.2760470895131
+    },
+    {
+      "id": 5,
+      "bbox": [
+        45.25074768066406,
+        45.29052734375,
+        4.3609819412231445,
+        4.756044864654541,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911819039734033
+    },
+    {
+      "id": 6,
+      "bbox": [
+        45.25074768066406,
+        47.23979187011719,
+        4.756044864654541,
+        4.965102195739746,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001554876768
+    },
+    {
+      "id": 7,
+      "bbox": [
+        45.29052734375,
+        45.32685852050781,
+        -4.3609819412231445,
+        -3.9655861854553223,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911842575856815
+    },
+    {
+      "id": 8,
+      "bbox": [
+        45.29052734375,
+        45.32685852050781,
+        3.9655861854553223,
+        4.3609819412231445,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911842575856815
+    },
+    {
+      "id": 9,
+      "bbox": [
+        45.32685852050781,
+        45.35423278808594,
+        -3.9655861854553223,
+        -3.63614821434021,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.09917200331762797
+    },
+    {
+      "id": 10,
+      "bbox": [
+        45.32685852050781,
+        45.359737396240234,
+        3.5698888301849365,
+        3.9655861854553223,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911829707068633
+    },
+    {
+      "id": 11,
+      "bbox": [
+        45.353858947753906,
+        48.998374938964844,
+        -3.6438491344451904,
+        1.4372996091842651,
+        0.0,
+        0.0
+      ],
+      "area": 10.342011782203144
+    },
+    {
+      "id": 12,
+      "bbox": [
+        45.353858947753906,
+        45.493160247802734,
+        -3.6438491344451904,
+        -0.7888666391372681,
+        0.0,
+        0.800000011920929
+      ],
+      "area": 2.28420102285652
+    },
+    {
+      "id": 13,
+      "bbox": [
+        45.353858947753906,
+        45.77641677856445,
+        -3.6438491344451904,
+        -3.2108724117279053,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3024995714023061
+    },
+    {
+      "id": 14,
+      "bbox": [
+        45.353858947753906,
+        48.998374938964844,
+        -3.6438491344451904,
+        1.4372996091842651,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "area": 10.383984413988742
+    },
+    {
+      "id": 15,
+      "bbox": [
+        45.35423278808594,
+        45.49312973022461,
+        -3.63614821434021,
+        -0.789496123790741,
+        0.0,
+        0.0
+      ],
+      "area": 0.04197523643006207
+    },
+    {
+      "id": 16,
+      "bbox": [
+        45.359737396240234,
+        45.389163970947266,
+        3.173919439315796,
+        3.5698888301849365,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911839694203262
+    },
+    {
+      "id": 17,
+      "bbox": [
+        45.389163970947266,
+        45.41513442993164,
+        2.7777085304260254,
+        3.173919439315796,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911834679567723
+    },
+    {
+      "id": 18,
+      "bbox": [
+        45.41513442993164,
+        45.437644958496094,
+        2.3812859058380127,
+        2.7777085304260254,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911837404023848
+    },
+    {
+      "id": 19,
+      "bbox": [
+        45.437644958496094,
+        45.456695556640625,
+        1.9846820831298828,
+        2.3812859058380127,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911833486297319
+    },
+    {
+      "id": 20,
+      "bbox": [
+        45.456695556640625,
+        45.47228240966797,
+        1.5879271030426025,
+        1.9846820831298828,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911831474074823
+    },
+    {
+      "id": 21,
+      "bbox": [
+        45.47228240966797,
+        45.48440933227539,
+        1.1910511255264282,
+        1.5879271030426025,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1191183674668863
+    },
+    {
+      "id": 22,
+      "bbox": [
+        45.48440933227539,
+        45.49306869506836,
+        0.7940844893455505,
+        1.1910511255264282,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11911832629818571
+    },
+    {
+      "id": 23,
+      "bbox": [
+        45.49306869506836,
+        45.498268127441406,
+        0.39705735445022583,
+        0.7940844893455505,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1191183584602819
+    },
+    {
+      "id": 24,
+      "bbox": [
+        45.49312973022461,
+        45.498268127441406,
+        -0.789496123790741,
+        -0.39705735445022583,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.11774172698925507
+    },
+    {
+      "id": 25,
+      "bbox": [
+        45.493160247802734,
+        45.887699127197266,
+        -0.7888666391372681,
+        -0.3302114009857178,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3025002292717097
+    },
+    {
+      "id": 26,
+      "bbox": [
+        45.498268127441406,
+        45.5,
+        -0.39705735445022583,
+        0.0,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1191183441672863
+    },
+    {
+      "id": 27,
+      "bbox": [
+        45.498268127441406,
+        45.5,
+        0.0,
+        0.39705735445022583,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1191183441672863
+    },
+    {
+      "id": 28,
+      "bbox": [
+        45.77641677856445,
+        46.194583892822266,
+        -3.2108724117279053,
+        -2.7736499309539795,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250092278405216
+    },
+    {
+      "id": 29,
+      "bbox": [
+        45.887699127197266,
+        46.277587890625,
+        -0.3302114009857178,
+        0.13240516185760498,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250096366134843
+    },
+    {
+      "id": 30,
+      "bbox": [
+        46.194583892822266,
+        46.60834884643555,
+        -2.7736499309539795,
+        -2.332261562347412,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3025000532147754
+    },
+    {
+      "id": 31,
+      "bbox": [
+        46.277587890625,
+        46.66282272338867,
+        0.13240516185760498,
+        0.5989031791687012,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250052749112605
+    },
+    {
+      "id": 32,
+      "bbox": [
+        46.60834884643555,
+        47.0177116394043,
+        -2.332261562347412,
+        -1.8867857456207275,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3025006609726177
+    },
+    {
+      "id": 33,
+      "bbox": [
+        46.66282272338867,
+        47.04340744018555,
+        0.5989031791687012,
+        1.0692040920257568,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250110549117726
+    },
+    {
+      "id": 34,
+      "bbox": [
+        47.0177116394043,
+        47.41933822631836,
+        -1.8867857456207275,
+        -1.5432305335998535,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.2642603351919025
+    },
+    {
+      "id": 35,
+      "bbox": [
+        47.04340744018555,
+        47.42266845703125,
+        1.0692040920257568,
+        1.4372996091842651,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.26425992348965177
+    },
+    {
+      "id": 36,
+      "bbox": [
+        47.23979187011719,
+        49.22883224487305,
+        -5.174159049987793,
+        -4.965102195739746,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.5999990023947243
+    },
+    {
+      "id": 37,
+      "bbox": [
+        47.23979187011719,
+        49.22883224487305,
+        4.965102195739746,
+        5.174159049987793,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.5999990023947243
+    },
+    {
+      "id": 38,
+      "bbox": [
+        47.41933822631836,
+        47.79062271118164,
+        -2.020906686782837,
+        -1.5432305335998535,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250069256940765
+    },
+    {
+      "id": 39,
+      "bbox": [
+        47.42266845703125,
+        47.82321548461914,
+        0.9838790893554688,
+        1.4372996091842651,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250127648958375
+    },
+    {
+      "id": 40,
+      "bbox": [
+        47.79062271118164,
+        48.15726089477539,
+        -2.5021579265594482,
+        -2.020906686782837,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250054274969895
+    },
+    {
+      "id": 41,
+      "bbox": [
+        47.82321548461914,
+        48.21934509277344,
+        0.5265989899635315,
+        0.9838790893554688,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3024994858493055
+    },
+    {
+      "id": 42,
+      "bbox": [
+        48.15726089477539,
+        48.51926040649414,
+        -2.986910820007324,
+        -2.5021579265594482,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250165875194024
+    },
+    {
+      "id": 43,
+      "bbox": [
+        48.21934509277344,
+        48.61106872558594,
+        0.06553275883197784,
+        0.5265989899635315,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250185443006883
+    },
+    {
+      "id": 44,
+      "bbox": [
+        48.51926040649414,
+        48.876617431640625,
+        -3.475092649459839,
+        -2.986910820007324,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.30250022397890436
+    },
+    {
+      "id": 45,
+      "bbox": [
+        48.61106872558594,
+        48.998374938964844,
+        -0.3992471992969513,
+        0.06553275883197784,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3025006306818873
+    },
+    {
+      "id": 46,
+      "bbox": [
+        48.876617431640625,
+        48.998374938964844,
+        -3.475092649459839,
+        -0.3992471992969513,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 1.5391272126770597
+    },
+    {
+      "id": 47,
+      "bbox": [
+        49.22883224487305,
+        51.21787643432617,
+        -5.38321590423584,
+        -5.174159049987793,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001405347508
+    },
+    {
+      "id": 48,
+      "bbox": [
+        49.22883224487305,
+        51.21787643432617,
+        5.174159049987793,
+        5.38321590423584,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001405347508
+    },
+    {
+      "id": 49,
+      "bbox": [
+        50.97483444213867,
+        55.36647415161133,
+        -1.6019487380981445,
+        5.7985124588012695,
+        0.0,
+        0.0
+      ],
+      "area": 14.110433795898984
+    },
+    {
+      "id": 50,
+      "bbox": [
+        50.97483444213867,
+        50.97483444213867,
+        -1.6019487380981445,
+        1.6019487380981445,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 1.6019487380981445
+    },
+    {
+      "id": 51,
+      "bbox": [
+        50.97483444213867,
+        51.48991775512695,
+        -1.6019487380981445,
+        -1.019065499305725,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.38892919965725264
+    },
+    {
+      "id": 52,
+      "bbox": [
+        50.97483444213867,
+        55.36656951904297,
+        -1.6019487380981445,
+        7.315059185028076,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "area": 15.046179572531855
+    },
+    {
+      "id": 53,
+      "bbox": [
+        50.97483444213867,
+        51.452301025390625,
+        1.6019487380981445,
+        2.216024160385132,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3889289660012597
+    },
+    {
+      "id": 54,
+      "bbox": [
+        51.21787643432617,
+        53.2069206237793,
+        -5.592272758483887,
+        -5.38321590423584,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001405347508
+    },
+    {
+      "id": 55,
+      "bbox": [
+        51.21787643432617,
+        53.2069206237793,
+        5.38321590423584,
+        5.592272758483887,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001405347508
+    },
+    {
+      "id": 56,
+      "bbox": [
+        51.452301025390625,
+        51.922630310058594,
+        2.216024160385132,
+        2.835582733154297,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3889288048949473
+    },
+    {
+      "id": 57,
+      "bbox": [
+        51.48991775512695,
+        51.99821853637695,
+        -1.019065499305725,
+        -0.43026143312454224,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3889279858054879
+    },
+    {
+      "id": 58,
+      "bbox": [
+        51.922630310058594,
+        52.38582992553711,
+        2.835582733154297,
+        3.4604904651641846,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.38892915720770616
+    },
+    {
+      "id": 59,
+      "bbox": [
+        51.99821853637695,
+        52.4997444152832,
+        -0.43026143312454224,
+        0.1643286496400833,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.38892979958296
+    },
+    {
+      "id": 60,
+      "bbox": [
+        52.38582992553711,
+        52.84190368652344,
+        3.4604904651641846,
+        4.090615272521973,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.388928190128944
+    },
+    {
+      "id": 61,
+      "bbox": [
+        52.4997444152832,
+        52.994483947753906,
+        0.1643286496400833,
+        0.76457279920578,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.38892809809971507
+    },
+    {
+      "id": 62,
+      "bbox": [
+        52.84190368652344,
+        53.29086685180664,
+        4.090615272521973,
+        4.725828170776367,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.38892909054539127
+    },
+    {
+      "id": 63,
+      "bbox": [
+        52.994483947753906,
+        53.48244857788086,
+        0.76457279920578,
+        1.3703413009643555,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3889296073770173
+    },
+    {
+      "id": 64,
+      "bbox": [
+        53.2069206237793,
+        55.19596481323242,
+        -5.801329612731934,
+        -5.592272758483887,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.6000001405347508
+    },
+    {
+      "id": 65,
+      "bbox": [
+        53.2069206237793,
+        53.93696594238281,
+        5.592272758483887,
+        5.669003486633301,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.22021998846910995
+    },
+    {
+      "id": 66,
+      "bbox": [
+        53.29086685180664,
+        53.73272705078125,
+        4.725828170776367,
+        5.366001605987549,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.38892880537058655
+    },
+    {
+      "id": 67,
+      "bbox": [
+        53.48244857788086,
+        53.96363067626953,
+        1.3703413009643555,
+        1.9815073013305664,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3889280434133533
+    },
+    {
+      "id": 68,
+      "bbox": [
+        53.73272705078125,
+        54.16749572753906,
+        5.366001605987549,
+        6.011012554168701,
+        0.0,
+        0.800000011920929
+      ],
+      "area": 0.512663661457225
+    },
+    {
+      "id": 69,
+      "bbox": [
+        53.93696594238281,
+        55.169158935546875,
+        5.669003486633301,
+        7.315059185028076,
+        0.0,
+        0.0
+      ],
+      "area": 0.9357466760848183
+    },
+    {
+      "id": 70,
+      "bbox": [
+        53.96363067626953,
+        54.438045501708984,
+        1.9815073013305664,
+        2.5979456901550293,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.388929850298626
+    },
+    {
+      "id": 71,
+      "bbox": [
+        54.16749572753906,
+        54.59518814086914,
+        6.011012554168701,
+        6.660737991333008,
+        0.0,
+        0.800000011920929
+      ],
+      "area": 0.6222868597170365
+    },
+    {
+      "id": 72,
+      "bbox": [
+        54.438045501708984,
+        54.90568923950195,
+        2.5979456901550293,
+        3.219534397125244,
+        0.30000001192092896,
+        0.800000011920929
+      ],
+      "area": 0.3889290379136927
+    },
+    {
+      "id": 73,
+      "bbox": [
+        54.59518814086914,
+        55.01581573486328,
+        6.660737991333008,
+        7.315059185028076,
+        0.0,
+        0.800000011920929
+      ],
+      "area": 0.6222867842428385
+    },
+    {
+      "id": 74,
+      "bbox": [
+        54.90568923950195,
+        55.36656951904297,
+        3.219534397125244,
+        3.8461530208587646,
+        0.0,
+        0.800000011920929
+      ],
+      "area": 0.38897720748230386
+    },
+    {
+      "id": 75,
+      "bbox": [
+        55.01581573486328,
+        55.36656951904297,
+        3.8461530208587646,
+        7.315059185028076,
+        0.0,
+        0.800000011920929
+      ],
+      "area": 2.201472738346918
+    },
+    {
+      "id": 76,
+      "bbox": [
+        55.169158935546875,
+        55.19596481323242,
+        5.7985124588012695,
+        5.801329612731934,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.008086051837875627
+    },
+    {
+      "id": 77,
+      "bbox": [
+        55.169158935546875,
+        55.36627197265625,
+        3.8491108417510986,
+        5.801329612731934,
+        0.0,
+        0.0
+      ],
+      "area": 0.03711229476948574
+    },
+    {
+      "id": 78,
+      "bbox": [
+        55.169158935546875,
+        55.36627197265625,
+        3.8491108417510986,
+        5.801329612731934,
+        0.30000001192092896,
+        0.30000001192092896
+      ],
+      "area": 0.03711229476948574
+    },
+    {
+      "id": 79,
+      "bbox": [
+        55.19596481323242,
+        55.24448776245117,
+        -5.801329612731934,
+        -5.31943941116333,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529810578592772
+    },
+    {
+      "id": 80,
+      "bbox": [
+        55.19596481323242,
+        55.24448776245117,
+        5.31943941116333,
+        5.801329612731934,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529810578592772
+    },
+    {
+      "id": 81,
+      "bbox": [
+        55.24448776245117,
+        55.2888069152832,
+        -5.31943941116333,
+        -4.837143898010254,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529826260550524
+    },
+    {
+      "id": 82,
+      "bbox": [
+        55.24448776245117,
+        55.2888069152832,
+        4.837143898010254,
+        5.31943941116333,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529826260550524
+    },
+    {
+      "id": 83,
+      "bbox": [
+        55.2888069152832,
+        55.32891082763672,
+        -4.837143898010254,
+        -4.354479789733887,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1452982055848652
+    },
+    {
+      "id": 84,
+      "bbox": [
+        55.2888069152832,
+        55.32891082763672,
+        4.354479789733887,
+        4.837143898010254,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1452982055848652
+    },
+    {
+      "id": 85,
+      "bbox": [
+        55.32891082763672,
+        55.364803314208984,
+        -4.354479789733887,
+        -3.8714842796325684,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1452981957256523
+    },
+    {
+      "id": 86,
+      "bbox": [
+        55.32891082763672,
+        55.364803314208984,
+        3.8714842796325684,
+        4.354479789733887,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1452981957256523
+    },
+    {
+      "id": 87,
+      "bbox": [
+        55.364803314208984,
+        55.396480560302734,
+        -3.8714842796325684,
+        -3.3881938457489014,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529824466977145
+    },
+    {
+      "id": 88,
+      "bbox": [
+        55.364803314208984,
+        55.36627197265625,
+        3.8491108417510986,
+        3.8714842796325684,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.006726477147820579
+    },
+    {
+      "id": 89,
+      "bbox": [
+        55.36627197265625,
+        55.36656951904297,
+        3.8460216522216797,
+        3.8491108417510986,
+        0.0,
+        0.0
+      ],
+      "area": 1.605840225238353e-07
+    },
+    {
+      "id": 90,
+      "bbox": [
+        55.36647415161133,
+        55.396480560302734,
+        3.3881938457489014,
+        3.8460216522216797,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.13764302797621825
+    },
+    {
+      "id": 91,
+      "bbox": [
+        55.396480560302734,
+        55.4239387512207,
+        -3.3881938457489014,
+        -2.9046456813812256,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529814807443547
+    },
+    {
+      "id": 92,
+      "bbox": [
+        55.396480560302734,
+        55.4239387512207,
+        2.9046456813812256,
+        3.3881938457489014,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529814807443547
+    },
+    {
+      "id": 93,
+      "bbox": [
+        55.4239387512207,
+        55.44717788696289,
+        -2.9046456813812256,
+        -2.4208760261535645,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529825871365393
+    },
+    {
+      "id": 94,
+      "bbox": [
+        55.4239387512207,
+        55.44717788696289,
+        2.4208760261535645,
+        2.9046456813812256,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529825871365393
+    },
+    {
+      "id": 95,
+      "bbox": [
+        55.44717788696289,
+        55.466190338134766,
+        -2.4208760261535645,
+        -1.9369220733642578,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529818592326724
+    },
+    {
+      "id": 96,
+      "bbox": [
+        55.44717788696289,
+        55.466190338134766,
+        1.9369220733642578,
+        2.4208760261535645,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529818592326724
+    },
+    {
+      "id": 97,
+      "bbox": [
+        55.466190338134766,
+        55.480979919433594,
+        -1.9369220733642578,
+        -1.4528206586837769,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529818892454793
+    },
+    {
+      "id": 98,
+      "bbox": [
+        55.466190338134766,
+        55.480979919433594,
+        1.4528206586837769,
+        1.9369220733642578,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529818892454793
+    },
+    {
+      "id": 99,
+      "bbox": [
+        55.480979919433594,
+        55.491546630859375,
+        -1.4528206586837769,
+        -0.968608558177948,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529822059403552
+    },
+    {
+      "id": 100,
+      "bbox": [
+        55.480979919433594,
+        55.491546630859375,
+        0.968608558177948,
+        1.4528206586837769,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529822059403552
+    },
+    {
+      "id": 101,
+      "bbox": [
+        55.491546630859375,
+        55.497886657714844,
+        -0.968608558177948,
+        -0.484322726726532,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529820474271926
+    },
+    {
+      "id": 102,
+      "bbox": [
+        55.491546630859375,
+        55.497886657714844,
+        0.484322726726532,
+        0.968608558177948,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.14529820474271926
+    },
+    {
+      "id": 103,
+      "bbox": [
+        55.497886657714844,
+        55.5,
+        -0.484322726726532,
+        0.0,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1452982070204103
+    },
+    {
+      "id": 104,
+      "bbox": [
+        55.497886657714844,
+        55.5,
+        0.0,
+        0.484322726726532,
+        0.0,
+        0.30000001192092896
+      ],
+      "area": 0.1452982070204103
+    }
+  ],
+  "boundary_selections": {
+    "wallbc1": [
+      3,
+      11,
+      15,
+      49,
+      69,
+      77,
+      89
+    ],
+    "wall2": [
+      4,
+      14,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      50,
+      51,
+      52,
+      53,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72
+    ],
+    "pc1": [
+      2,
+      6,
+      36,
+      37,
+      47,
+      48,
+      54,
+      55,
+      64,
+      65
+    ],
+    "inl1": [
+      1,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "out1": [
+      73,
+      74,
+      75,
+      76,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ]
+  },
+  "wall2_settings": {
+    "BoundaryCondition": [
+      "NoSlip"
+    ],
+    "TranslationalVelocityOption": [
+      "Manual"
+    ],
+    "utr": [
+      "-omega*y",
+      "omega*x",
+      "0"
+    ],
+    "uvwwall": [
+      "0",
+      "0",
+      "0"
+    ],
+    "SlidingWall": [
+      "0"
+    ]
+  },
+  "pc1_settings": {
+    "pdiff": [
+      "0"
+    ],
+    "TransformationMethod": [
+      "automatic"
+    ]
+  },
+  "initial_pressure": "0",
+  "sha256_after": "d573bb36aa9013d641795fe9c50e558b272704822cb288ed5531fa24700dddd0"
+}

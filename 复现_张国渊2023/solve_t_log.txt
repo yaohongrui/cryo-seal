@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\comsol\干气密封\复现_张国渊2023\run_transient.py", line 19, in <module>
+    std = j.study().create("stdt", "Transient")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: No matching overloads found for com.comsol.clientapi.impl.StudyListClient.create(str,str), options are:
+	public com.comsol.model.Study com.comsol.clientapi.impl.StudyListClient.create(java.lang.String)
+

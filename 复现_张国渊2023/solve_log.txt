@@ -1,0 +1,4 @@
+SOLVE_FAIL: Exception: 	com.comsol.util.exceptions.FlException: 以下特征遇到问题： Messages: 	以下特征遇到问题： 	- 特征: 稳态求解器 1 (sol1/s1)  	找不到解。  	达到最大牛顿迭代次数。  	返回的解不收敛。  	没有返回所有参数步长。 
+elapsed 1674s
+p min=-2.465e+18 max=3.454e+18
+saved
