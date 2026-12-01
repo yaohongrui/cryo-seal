@@ -1,0 +1,19 @@
+case: film=3.0 μm  hmax=0.15 hmin=0.02 rpm=8000.0  out=D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1_sector_v5.mph
+domains 3 boundaries 408
+film domains [1] cap domains [2, 3]
+elements: 214931
+in 最大面: [(32, 0.001643), (19, 0.001643), (42, 0.001643), (26, 0.001643), (36, 0.001643)]
+out 最大面: [(380, 0.002004), (400, 0.002004), (384, 0.002004), (394, 0.002004), (403, 0.002004)]
+total face area 237.2939
+  bnd 3 area 105.7661 stator
+  bnd 4 area 80.3153 rotor_flat
+  bnd 210 area 15.1090 groovetop
+  bnd 209 area 15.1090 interior_zH
+  bnd 17 area 10.3417 groovetop
+  bnd 16 area 10.3417 interior_zH
+  bnd 6 area 0.0300 cutp
+  bnd 2 area 0.0300 cutm
+  bnd 208 area 0.0160 sidewall
+  bnd 204 area 0.0154 sidewall
+{'stator': (1, 105.7661), 'groovetop': (2, 25.4508), 'rotor_flat': (1, 80.3153), 'interior_zH': (2, 25.4508), 'in': (42, 0.0432), 'out': (42, 0.0528), 'cutm': (1, 0.03), 'cutp': (1, 0.03), 'sidewall': (316, 0.155)}
+saved D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1_sector_v5.mph elements 214931

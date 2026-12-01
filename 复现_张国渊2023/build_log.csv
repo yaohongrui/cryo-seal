@@ -1,0 +1,4 @@
+model,film_um,hmax_mm,hmin_mm,rpm,elems
+D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1_sector_v5.mph,3.0,0.15,0.02,8000.0,214931
+zhang2023_L1_h12.mph,3.0,0.12,0.016,8000.0,421171
+zhang2023_L1_h10.mph,3.0,0.1,0.013,8000.0,684983
