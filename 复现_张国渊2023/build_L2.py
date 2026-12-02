@@ -27,13 +27,14 @@ L2 目标:用 COMSOL 的 Mixture Model (LaminarMixtureModel) + 式(7)质量源,
   汽化所需量级小约 5 个数量级,phid 会停在 1e-4。因此把式(7)前置系数
   整体吸收进 cav_scale,以"出现稳定空化分支且开启力与论文同量级"
   标定为 cav_scale = 150(这是 L2 最大不确定来源)。
-* 空化多解:cav_scale 从 150 加到 200 会跳回"无空化"平凡解;
-  高 cav_scale 必须用 run_seq_L2.py 逐级单点续算,不要用一次性参数扫描。
+* 空化多解:cav_scale 100–170 在空化分支,170→180 跳回"无空化"平凡解
+  (开启力 1821→1267 N);高 cav_scale 必须用 run_seq_L2.py 逐级单点续算,
+  不要用一次性参数扫描。
 
 用法
 ----
   python build_L2.py --base zhang2023_L1_sector_v5.mph \\
-      --rpm 8000 --cav-scale 150 --out zhang2023_L2_mix_v3.mph
+      --rpm 8000 --cav-scale 150 --visc krieger --out zhang2023_L2_mix_v3.mph
   python run_seq_L2.py zhang2023_L2_mix_v3.mph --scales 0,1,3,10,30,100,120,150 --out zhang2023_L2_seq.mph
 """
 

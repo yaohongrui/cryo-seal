@@ -1,7 +1,11 @@
 """L2 两相指标后处理:开启力、压力范围、气相体积分数、泄漏量(式5/6 口径)。"""
 
 import csv
+import json
+import os
+
 import jpype
+import mph
 
 PATM = 101325.0
 NSEC = 30
@@ -67,3 +71,32 @@ def compute(j, groups, solnum=1):
     d["Q1_liq_g_s"] = 0.5 * (abs(qp_l) + abs(qm_l)) * 1e3
     d["Q2_liq_g_s"] = abs(q_out_l) * 1e3
     return d
+
+
+def main():
+    import argparse
+
+    here = os.path.dirname(os.path.abspath(__file__))
+    ap = argparse.ArgumentParser(description="L2 后处理：开启力/压力/φ/泄漏")
+    ap.add_argument("model")
+    ap.add_argument("--faces", default=os.path.join(here, "zhang2023_L1_sector_v5_faces.csv"))
+    ap.add_argument("--solnum", type=int, default=1)
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args()
+
+    c = mph.start(cores=2)
+    try:
+        m = c.load(a.model)
+        d = compute(m.java, load_groups(a.faces), a.solnum)
+    finally:
+        c.clear()
+
+    if a.json:
+        print(json.dumps(d, ensure_ascii=False, indent=2))
+    else:
+        for k, v in d.items():
+            print(f"{k:22s} {v:.6g}")
+
+
+if __name__ == "__main__":
+    main()
