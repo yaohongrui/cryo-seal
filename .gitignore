@@ -3,11 +3,15 @@
 *.mphbin
 
 # 文献 PDF：有版权，不入库；以 docs/文献清单.md 中的 DOI 为准
-文献/
+文献/*.pdf
 
 
 # 论文全文提取文本：同样有版权
 _tmp_read/*.txt
+
+# 解析过程中的临时/中间文本（只保留 MinerU 正式产物）
+文献/解析版/_*.md
+文献/解析版/*_tmp.md
 
 # LibreOffice / Office 锁文件
 .~lock.*
