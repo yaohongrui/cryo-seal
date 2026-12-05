@@ -1,0 +1,2 @@
+film_um,alpha1_deg,alpha2_deg,hmax_mm,hmin_mm,n_domains,n_boundaries,n_elements,mesh_time_s,sys_used_gb,area_in_mm2,area_in_theo_mm2,area_out_mm2,area_out_theo_mm2,area_cutp_mm2,area_cutm_mm2
+6.0,15.0,15.0,0.5,0.05,1,197,47181,1.36,6.55,0.188494,0.188496,0.586427,0.586431,0.06,0.06
