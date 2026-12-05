@@ -25,7 +25,7 @@ import mph
 import numpy as np
 
 from build_geometry import (
-    RI, RO, NG, build_geom, build_mesh, measure_and_classify_faces, verify_groups, get_mem_rss_gb
+    RI, RO, NG, build_geom, build_mesh, enforce_periodic_mesh, measure_and_classify_faces, verify_groups, get_mem_rss_gb
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -212,6 +212,8 @@ def run_case(tag: str, hmax: float, hmin: float, zscale: float = 250.0):
         n_elem, mesh_time = build_mesh(model, hmax, hmin, zscale=zscale)
         grp, faces = measure_and_classify_faces(j, nb, h_mm)
         verify_groups(grp, faces, h_mm, w_out_deg)
+        n_elem, pmesh_time = enforce_periodic_mesh(model, grp, zscale=zscale)
+        mesh_time += pmesh_time
 
         setup_physics_p2(j, grp)
         t0 = time.time()

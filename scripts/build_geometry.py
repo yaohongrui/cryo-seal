@@ -155,6 +155,33 @@ def build_mesh(model, hmax: float, hmin: float, zscale: float = ZSCALE):
     return n_elem, elapsed
 
 
+def enforce_periodic_mesh(model, grp, zscale: float = ZSCALE):
+    """Rebuild mesh1 with 1:1 matched periodic faces (Map + Convert + CopyFace) before FreeTet."""
+    j = model.java
+    mesh = j.component("comp1").mesh("mesh1")
+    mesh.feature().remove("ftet1")
+    JArr = jpype.JArray(jpype.JInt)
+
+    mp = mesh.create("map1", "Map")
+    mp.selection().set(JArr(grp["cutm"]))
+    conv = mesh.create("conv1", "Convert")
+    conv.selection().geom(2)
+    conv.selection().set(JArr(grp["cutm"]))
+    cpf = mesh.create("cpf1", "CopyFace")
+    cpf.selection("source").set(JArr(grp["cutm"]))
+    cpf.selection("destination").set(JArr(grp["cutp"]))
+
+    ftet = mesh.create("ftet1", "FreeTet")
+    ftet.selection().geom(3)
+    ftet.selection().all()
+    ftet.set("zscale", str(zscale))
+
+    t0 = time.time()
+    mesh.run()
+    elapsed = time.time() - t0
+    return int(mesh.getNumElem()), elapsed
+
+
 def measure_and_classify_faces(j, nb: int, h_mm: float):
     g = j.component("comp1").geom("geom1")
     m = g.measureFinal()
