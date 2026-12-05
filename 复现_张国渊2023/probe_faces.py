@@ -1,11 +1,13 @@
 """诊断:重建几何(不划网格),逐个打印 r≈Ri / r≈Ro 的竖直面 bbox+面积,核对槽口分类。"""
 import math
+import os
 import mph
 import jpype
 
 import build_L1 as B
 
-B.set_case(3.0, 0.15, 0.02, 8000.0, B.D + r"\probe.mph", B.D + r"\probe_faces.csv")
+B.set_case(3.0, 0.15, 0.02, 8000.0,
+           os.path.join(B.D, "probe.mph"), os.path.join(B.D, "probe_faces.csv"))
 c = mph.start(cores=2)
 m = c.create("probe")
 j = m.java

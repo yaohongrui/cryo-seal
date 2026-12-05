@@ -18,10 +18,10 @@ import mph
 
 import l1_metrics
 
-D = r"D:\comsol\干气密封\复现_张国渊2023"
-CSV = D + r"\results_L1.csv"
-LOG = D + r"\solve_L1_log.txt"
-BUILD_LOG = D + r"\build_log.csv"
+D = os.path.dirname(os.path.abspath(__file__))
+CSV = os.path.join(D, "results_L1.csv")
+LOG = os.path.join(D, "solve_L1_log.txt")
+BUILD_LOG = os.path.join(D, "build_log.csv")
 
 COLS = ["model", "film_um", "hmax_mm", "rpm", "elems", "pmin_MPa", "pmax_MPa",
         "F_gauge_N", "F_abs_N", "Q1_g_s", "Q2_g_s", "Q_g_s",
@@ -29,18 +29,11 @@ COLS = ["model", "film_um", "hmax_mm", "rpm", "elems", "pmin_MPa", "pmax_MPa",
 
 
 def free_mem_gb():
-    import ctypes
-
-    class M(ctypes.Structure):
-        _fields_ = [("l", ctypes.c_ulong), ("load", ctypes.c_ulong),
-                    ("tot", ctypes.c_ulonglong), ("avail", ctypes.c_ulonglong),
-                    ("tp", ctypes.c_ulonglong), ("ap", ctypes.c_ulonglong),
-                    ("tv", ctypes.c_ulonglong), ("av", ctypes.c_ulonglong),
-                    ("ae", ctypes.c_ulonglong)]
-    s = M()
-    s.l = ctypes.sizeof(s)
-    ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(s))
-    return s.avail / 2 ** 30
+    with open("/proc/meminfo", encoding="ascii") as f:
+        for line in f:
+            if line.startswith("MemAvailable:"):
+                return int(line.split()[1]) / 2 ** 20
+    return 0.0
 
 
 def log(msg):
@@ -78,14 +71,14 @@ def append_row(row):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default=D + r"\zhang2023_L1_sector_v5.mph")
+    ap.add_argument("--model", default=os.path.join(D, "zhang2023_L1_sector_v5.mph"))
     ap.add_argument("--rpm", default="0.1,2000,5000,8000")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--maxiter", type=int, default=0,
                     help=">0 时显式建求解序列并把牛顿最大迭代次数调高(难收敛转速用)")
     args = ap.parse_args()
 
-    model_path = args.model if os.path.isabs(args.model) else D + "\\" + args.model
+    model_path = args.model if os.path.isabs(args.model) else os.path.join(D, args.model)
     rpms = [s.strip() for s in args.rpm.split(",") if s.strip()]
     film, hmax, elems_build = build_info(model_path)
     done = set() if args.force else existing_keys()

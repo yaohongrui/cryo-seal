@@ -9,6 +9,7 @@
 """
 
 import math
+import os
 import sys
 import time
 
@@ -16,9 +17,9 @@ import jpype
 import numpy as np
 import mph
 
-D = r"D:\comsol\干气密封\复现_张国渊2023"
-OUT = D + r"\zhang2023_L1_sector_v4.mph"
-LOG = D + r"\solve_v4_log.txt"
+D = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(D, "zhang2023_L1_sector_v4.mph")
+LOG = os.path.join(D, "solve_v4_log.txt")
 
 LEVELS = [0.0, 2000.0, 5000.0, 8000.0]
 PIN, POUT = 1.0e6, 0.1e6
@@ -32,16 +33,11 @@ def log(msg):
 
 
 def free_mem_gb():
-    import ctypes
-    class MEMORYSTATUSEX(ctypes.Structure):
-        _fields_ = [("dwLength", ctypes.c_ulong), ("dwMemoryLoad", ctypes.c_ulong),
-                    ("ullTotalPhys", ctypes.c_ulonglong), ("ullAvailPhys", ctypes.c_ulonglong),
-                    ("ullTotalPageFile", ctypes.c_ulonglong), ("ullAvailPageFile", ctypes.c_ulonglong),
-                    ("ullTotalVirtual", ctypes.c_ulonglong), ("ullAvailVirtual", ctypes.c_ulonglong),
-                    ("ullAvailExtendedVirtual", ctypes.c_ulonglong)]
-    st = MEMORYSTATUSEX(); st.dwLength = ctypes.sizeof(st)
-    ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(st))
-    return st.ullAvailPhys / 2**30
+    with open("/proc/meminfo", encoding="ascii") as f:
+        for line in f:
+            if line.startswith("MemAvailable:"):
+                return int(line.split()[1]) / 2 ** 20
+    return 0.0
 
 
 def main():
@@ -100,7 +96,7 @@ def main():
         num = j.result().numerical().create("is1", "IntSurface")
         groups = {}
         import csv as _csv
-        for r in _csv.DictReader(open(D + r"\faces_v4.csv", encoding="utf-8")):
+        for r in _csv.DictReader(open(os.path.join(D, "faces_v4.csv"), encoding="utf-8")):
             groups.setdefault(r["group"], []).append(int(r["bnd"]))
         # 开启力
         num.selection().set(JArr(groups["stator"]))

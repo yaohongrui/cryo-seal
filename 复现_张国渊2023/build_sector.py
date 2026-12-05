@@ -32,7 +32,8 @@ RHO = 807.01
 MU = 161.97e-6
 NSEG = 5          # 每条切割边分几段
 
-OUT = r"D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1_sector.mph"
+D = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(D, "zhang2023_L1_sector.mph")
 
 
 def arc_points(r, th0, th1, n=20):

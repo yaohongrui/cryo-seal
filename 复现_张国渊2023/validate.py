@@ -8,12 +8,14 @@
 
 import importlib.util
 import math
+import os
 
 import numpy as np
 import mph
 
+HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location(
-    "bs2", r"D:\comsol\干气密封\复现_张国渊2023\build_sector2.py")
+    "bs2", os.path.join(HERE, "build_sector2.py"))
 bs2 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(bs2)
 

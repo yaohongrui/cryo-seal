@@ -32,7 +32,7 @@ POUT = 0.1e6
 RHO = 807.01
 MU = 161.97e-6
 
-OUT = r"D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1_half.mph"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "zhang2023_L1_half.mph")
 
 
 def rot(pts, deg):

@@ -15,6 +15,7 @@
 """
 
 import math
+import os
 import sys
 
 import numpy as np
@@ -30,7 +31,7 @@ ALPHA = 40.0                         # 螺旋角（相对圆周方向），假�
 GAMMA = 0.3                          # 槽宽比，假设
 BETA = 40.0                          # 人字槽角（相对圆周方向），假设
 
-MPH_OUT = r"D:\comsol\干气密封\复现_张国渊2023\zhang2023_geom.mph"
+MPH_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "zhang2023_geom.mph")
 
 
 def arc_points(r, th0, th1, n=60):

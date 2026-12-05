@@ -1,6 +1,8 @@
 import pymupdf, os, glob
-src = r"D:\comsol\干气密封\文献"
-out = r"D:\comsol\干气密封\_tmp_read"
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+src = os.path.join(ROOT, "文献")
+out = HERE
 for p in sorted(glob.glob(os.path.join(src, "*.pdf"))):
     doc = pymupdf.open(p)
     name = os.path.splitext(os.path.basename(p))[0]

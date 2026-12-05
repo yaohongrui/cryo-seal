@@ -11,6 +11,7 @@
 """
 
 import math
+import os
 import sys
 
 import numpy as np
@@ -30,7 +31,7 @@ POUT = 0.1e6        # Pa
 RHO = 807.01        # kg/m3
 MU = 161.97e-6      # Pa*s
 
-OUT = r"D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1.mph"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "zhang2023_L1.mph")
 
 
 def rot(pts, deg):

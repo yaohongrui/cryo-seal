@@ -37,8 +37,9 @@ RHO = 807.01
 MU = 161.97e-6
 NSEG = 5
 
-OUT = r"D:\comsol\干气密封\复现_张国渊2023\zhang2023_L1_sector_x100.mph"
-RES = r"D:\comsol\干气密封\复现_张国渊2023\results_x100.csv"
+D = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(D, "zhang2023_L1_sector_x100.mph")
+RES = os.path.join(D, "results_x100.csv")
 
 
 def arc_points(r, th0, th1, n=25):
@@ -155,7 +156,7 @@ def face_groups():
     """按几何特征分组边界(轴向放大后 z 阈值同步 ×SCALE)。"""
     import csv
     rows = list(csv.DictReader(open(
-        r"D:\comsol\干气密封\复现_张国渊2023\faces.csv", encoding="utf-8-sig")))
+        os.path.join(D, "faces.csv"), encoding="utf-8-sig")))
     g = {"bot": [], "in": [], "out": [], "cut": [], "rotor": []}
     for r in rows:
         b = int(r["bnd"])

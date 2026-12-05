@@ -32,10 +32,10 @@ import jpype
 import numpy as np
 import mph
 
-D = r"D:\comsol\干气密封\复现_张国渊2023"
-OUT = D + r"\zhang2023_L1_sector_v5.mph"
-FACES_CSV = D + r"\faces_v5.csv"
-BUILD_LOG = D + r"\build_log.csv"
+D = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(D, "zhang2023_L1_sector_v5.mph")
+FACES_CSV = os.path.join(D, "faces_v5.csv")
+BUILD_LOG = os.path.join(D, "build_log.csv")
 
 # ---- 参数(论文表1/正文;槽型角向参数为假设值,同 v3) ----
 Ri, Rdi, Rdo, Ro, Rhg = 45.5, 49.0, 51.0, 55.5, 47.4
@@ -397,7 +397,7 @@ def set_case(film_um, hmax, hmin, rpm, out, faces_csv):
 def default_paths(film_um, hmax):
     tag = "v5" if abs(film_um - 3.0) < 1e-9 and abs(hmax - 0.15) < 1e-9 else \
         f"h{film_um:g}um_hmax{hmax:g}"
-    return D + rf"\zhang2023_L1_sector_{tag}.mph", D + rf"\faces_{tag}.csv"
+    return os.path.join(D, f"zhang2023_L1_sector_{tag}.mph"), os.path.join(D, f"faces_{tag}.csv")
 
 
 def main(argv=None):

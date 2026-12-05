@@ -1,13 +1,14 @@
 """v4 后处理:质量守恒 + 开启力(表压/绝压)。加载已保存的 8000rpm 解。"""
 import csv
 import math
+import os
 import jpype
 import numpy as np
 import mph
 
-D = r"D:\comsol\干气密封\复现_张国渊2023"
-OUT = D + r"\zhang2023_L1_sector_v4.mph"
-LOG = D + r"\solve_v4_log.txt"
+D = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(D, "zhang2023_L1_sector_v4.mph")
+LOG = os.path.join(D, "solve_v4_log.txt")
 
 c = mph.start(cores=2)
 j = c.load(OUT).java
@@ -15,7 +16,7 @@ JArr = jpype.JArray(jpype.JInt)
 m = c.models()[0]
 
 groups = {}
-for r in csv.DictReader(open(D + r"\faces_v4.csv", encoding="utf-8")):
+for r in csv.DictReader(open(os.path.join(D, "faces_v4.csv"), encoding="utf-8")):
     groups.setdefault(r["group"], []).append(int(r["bnd"]))
 
 for t in list(j.result().numerical().tags()):

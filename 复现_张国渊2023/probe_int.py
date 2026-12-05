@@ -1,6 +1,7 @@
+import os
 import jpype, mph
-D = r"D:\comsol\干气密封\复现_张国渊2023"
-c = mph.start(cores=2); m = c.load(D + r"\zhang2023_L1_sector_v4.mph"); j = m.java
+D = os.path.dirname(os.path.abspath(__file__))
+c = mph.start(cores=2); m = c.load(os.path.join(D, "zhang2023_L1_sector_v4.mph")); j = m.java
 JArr = jpype.JArray(jpype.JInt)
 print("datasets:", list(j.result().dataset().tags()), flush=True)
 ds = j.result().dataset().create("msh1", "Mesh")

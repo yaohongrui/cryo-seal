@@ -14,8 +14,9 @@ import jpype
 import numpy as np
 import mph
 
+HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location(
-    "bs", r"D:\comsol\干气密封\复现_张国渊2023\build_sector.py")
+    "bs", os.path.join(HERE, "build_sector.py"))
 bs = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(bs)
 
@@ -24,7 +25,7 @@ RHO, MU = bs.RHO, bs.MU
 PIN, POUT = bs.PIN, bs.POUT
 OMEGA_RPM = bs.OMEGA_RPM
 OUT = bs.OUT
-FACES = r"D:\comsol\干气密封\复现_张国渊2023\faces.csv"
+FACES = os.path.join(HERE, "faces.csv")
 
 
 def face_groups():
