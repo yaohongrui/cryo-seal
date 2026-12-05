@@ -1,40 +1,56 @@
-# 干气密封 COMSOL 仿真
+# 液氢涡轮泵机械密封：稳态相变 CFD（COMSOL）
 
-液氢/液氧涡轮泵用机械密封端面流场仿真（COMSOL 6.3 + Python `mph`）。
+课题：液氢（LH2）涡轮泵端面机械密封的**稳态**流场/温度/相态分析。
+参照 文献3（兰州理工丁雪兴组，液氧、三维 CFD、连续沸腾）的**框架与思路**，介质换成液氢，
+求解器用 COMSOL。详见 `docs/任务确认_液氢稳态.md`（任务书，含老师确认的范围）。
 
-当前阶段：复现 张国渊等《低温高速动静结合型机械密封两相流仿真与实验》（航空学报, 2022），
-目标是先"对得上"文献数据（液氢密度 68.9 → 0.19 kg/m³ 等），再展示三维 CFD 相对二维
-Reynolds 方程的增量。
+## 范围
 
-## 目录结构
+做：液膜压力场、温度场、气相体积分数分布 + 动静环环体温度 + F / Q / K_s / f（随膜厚）。
+不做：微扰动态刚度/阻尼、轴向稳定性（文献3 后半）。
+
+## 目录
 
 ```
-复现_张国渊2023/
-  build_zhang2023.py   # 参数化建模脚本（几何/网格/求解三阶段）
-  params.csv           # 参数的单一来源（论文值 + 假设值）
-  results/             # 算例输出（小 CSV / PNG 入库，大输出不入库）
+README.md
 docs/
-  文献清单.md          # 文献分组阅读计划与关键数据
+  任务确认_液氢稳态.md     ★任务书：范围、介质、求解器、待确认项
+  建模注意事项.md          ★COMSOL 踩坑清单（16 GB 内存本机），建模前必读
+  文献清单.md              文献分级阅读计划 + 关键数据 + 定位
   领域地图_尹源2017综述.md
-_tmp_read/             # 文献 PDF 的文本提取（txt 不入库）
+文献/
+  3-高速液氧...（文献3 原稿 docx）   项目核心模板，未发表稿，勿外传
+  解析版/*.md                          MinerU 解析全文
+assets/几何/               手搭几何（对数螺旋槽环.mphbin）
+_tmp_read/                 PDF/docx 文本抽取（不入库）
+archive/
+  练手_张国渊2023/         ★练手复现存档（液氮、等温、层流）；脚本可当模板复用
+  早期草稿/                Untitled*.mph
 ```
+
+## 从练手存档里能直接复用的东西
+
+`archive/练手_张国渊2023/` 虽然对象不对（液氮、等温空化、12° 扇区），但**方法骨架全部可用**：
+
+| 文件 | 可复用部分 |
+|---|---|
+| `build_L1.py` | 周期扇区几何、槽型多边形参数化、`zscale` 轴向放大划网格 |
+| `build_L2.py` | Mixture 接口 + 自定义 `MassTransfer` 相变源项的写法 |
+| `l1_metrics.py` / `l2_metrics.py` | `IntVolume`/`IntSurface` 积分开启力、泄漏量、φ 平均 |
+| `run_solve_L1.py` / `run_seq_L2.py` | 逐级续算（`initmethod=sol`），避开 COMSOL 参数扫描崩溃 |
+| `交接文档.md` §7、`诊断记录_20261130/` | COMSOL 6.4 API 坑、接口类型名、选域/选解陷阱 |
+
+**不要复用**：几何尺寸、物性、`cav_scale` 标定值、等温假设、层流假设。
 
 ## 环境
 
-- COMSOL Multiphysics 6.3（LiveLink / Java API）
-- Python 3.x，依赖：`pip install numpy mph`
-
-## 用法
-
-```bash
-python build_zhang2023.py geom   # 只建几何并存盘
-python build_zhang2023.py mesh   # 几何 + 网格
-python build_zhang2023.py l1     # 几何 + 网格 + 单相层流 + 求解
-```
+- COMSOL 6.4（`/usr/local/comsol64/bin/comsol`，license `~/comsol64-license.dat`）
+- Python 3 + `mph 1.4.0`、`numpy`、`jpype`、`matplotlib`；建议加 `CoolProp`（20 K 液氢物性）
+- 本机 16 GB / 16 核：**不要整环 360°，不要 200 万网格**
 
 ## 约定
 
-- **脚本即模型**：`.mph` 是构建产物，不入库；重要手动调整要迁回 `build_zhang2023.py`
-- **参数进 `params.csv`**：论文给出值与假设值分开标注
-- 文献 PDF 不入库（版权），引用以 `docs/文献清单.md` 的 DOI 为准
-- 每跑完一个算例，把 CSV/图导出到 `results/<case>/` 后提交
+- 脚本即模型：`.mph` 是构建产物，不入库；手动调整必须迁回脚本。
+- 参数进 CSV，文献值/假设值分开标注。
+- 每跑完一个算例，导出小 CSV/PNG 入库。
+- 文献 PDF/docx 不入库（版权）。

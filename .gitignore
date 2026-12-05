@@ -1,9 +1,12 @@
 # COMSOL 模型与二进制：由 build_zhang2023.py 重建，大文件备份走服务器 restic
 *.mph
 *.mphbin
+# 例外：手搭几何小文件入库
+!assets/几何/*.mphbin
 
-# 文献 PDF：有版权，不入库；以 docs/文献清单.md 中的 DOI 为准
+# 文献原文（PDF / Word 稿）：有版权或未发表，不入库；以 docs/文献清单.md 的 DOI 为准
 文献/*.pdf
+文献/*.docx
 
 
 # 论文全文提取文本：同样有版权
@@ -17,7 +20,8 @@ _tmp_read/*.txt
 .~lock.*
 ~$*
 
-# Python
+# Python / 环境
+.venv/
 __pycache__/
 *.pyc
 
@@ -27,6 +31,8 @@ __pycache__/
 *.pvd
 *.h5
 *.log
+
+.pi/npm/
 
 # 系统文件
 .DS_Store
