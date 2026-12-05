@@ -133,7 +133,7 @@ def build_geom(j, h_mm: float, alpha1: float, alpha2: float):
     return g, w_out_deg
 
 
-def build_mesh(model, hmax: float, hmin: float):
+def build_mesh(model, hmax: float, hmin: float, zscale: float = ZSCALE):
     j = model.java
     comp = j.component("comp1")
     mesh = comp.mesh().create("mesh1")
@@ -146,7 +146,7 @@ def build_mesh(model, hmax: float, hmin: float):
     ft = mesh.create("ftet1", "FreeTet")
     ft.selection().geom(3)
     ft.selection().all()
-    ft.set("zscale", str(ZSCALE))
+    ft.set("zscale", str(zscale))
 
     t0 = time.time()
     mesh.run()
@@ -166,11 +166,11 @@ def measure_and_classify_faces(j, nb: int, h_mm: float):
         bb = [float(v) for v in m.getBoundingBox()]
         faces[b] = {"bbox": bb, "area": float(m.getArea())}
 
-    # Mesh-integrated centroids & outward normals
+    # Mesh-integrated centroids & outward normals (preserve any existing solution datasets!)
     for t in list(j.result().numerical().tags()):
         j.result().numerical().remove(t)
-    for t in list(j.result().dataset().tags()):
-        j.result().dataset().remove(t)
+    if "msh1" in [str(t) for t in j.result().dataset().tags()]:
+        j.result().dataset().remove("msh1")
     ds = j.result().dataset().create("msh1", "Mesh")
     ds.set("mesh", "mesh1")
     num = j.result().numerical().create("cm1", "IntSurface")
@@ -188,10 +188,8 @@ def measure_and_classify_faces(j, nb: int, h_mm: float):
         f["nx"] = vals["nx"] / a_m2
         f["ny"] = vals["ny"] / a_m2
 
-    for t in list(j.result().numerical().tags()):
-        j.result().numerical().remove(t)
-    for t in list(j.result().dataset().tags()):
-        j.result().dataset().remove(t)
+    j.result().numerical().remove("cm1")
+    j.result().dataset().remove("msh1")
 
     tol = 1e-4
     grp = {
