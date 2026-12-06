@@ -227,19 +227,28 @@ def plot_radial_phase(model, dset_display: str, out_png: Path):
 def main():
     p3_mph = RES_DIR / "p3_sector_h6_a15.mph"
     out_mph = RES_DIR / "p4_sector_h6_a15.mph"
-    c_lee_ladder = [0.01, 0.02]
+    import os, sys
+    resume = os.environ.get("P4_RESUME") == "1"
+    c_lee_ladder = [float(x) for x in os.environ.get("P4_LADDER", "0.01,0.02").split(",")]
 
     client = mph.start(cores=8)
     try:
-        model = client.load(str(p3_mph))
+        model = client.load(str(out_mph if resume else p3_mph))
         j = model.java
         nb = int(j.component("comp1").geom("geom1").getNBoundaries())
         grp, _ = measure_and_classify_faces(j, nb, FILM_UM / 1000.0)
-        setup_p4_physics(j, grp)
+        if not resume:
+            setup_p4_physics(j, grp)
 
         rows = []
         prev_sol = "sol2"  # P3 solution
-        for idx, c_val in enumerate(c_lee_ladder, start=3):
+        start = 3
+        if resume:
+            prev_sol = [str(t) for t in j.sol().tags()][-1]
+            start = len(list(j.study().tags())) + 1
+            with open(RES_DIR / "p4_phase_change.csv", encoding="utf-8") as f:
+                rows = [{k: float(v) for k, v in r.items() if v not in ("", None)} for r in csv.DictReader(f)]
+        for idx, c_val in enumerate(c_lee_ladder, start=start):
             j.param().set("C_lee", f"{c_val}[1/s]")
             std_tag = f"std{idx}"
             std = j.study().create(std_tag)
